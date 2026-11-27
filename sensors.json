@@ -1,0 +1,287 @@
+[
+  {
+    "id": "A-01",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "A-02",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "A-03",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "A-04",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "A-05",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "A-06",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "A-07",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "A-08",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-A-09",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-A-10",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-A-11",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L2-ZA-01",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L2-ZA-02",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L2-ZA-03",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L2-ZA-04",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L2-ZA-05",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L2-ZA-06",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-01",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-02",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-03",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-04",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-05",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-06",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-07",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-08",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-09",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-10",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-11",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-12",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-13",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-14",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-15",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-16",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-17",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-18",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-19",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-20",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-21",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-22",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-23",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-24",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-25",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-26",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-27",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-28",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-29",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-30",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-31",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-32",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-33",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-34",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-35",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-36",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-37",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-38",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-39",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-TZA-40",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  }
+]

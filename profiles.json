@@ -1,0 +1,60 @@
+{
+  "driver@parking-system.test": {
+    "email": "driver@parking-system.test",
+    "fullName": "Demo",
+    "phone": "+1 (555) 234-5678",
+    "plate": "NY-7842-AB",
+    "vehicleType": "Sedan",
+    "notes": "Priority Access Member",
+    "driverLicenseNumber": "D-678",
+    "nidNumber": "N-214"
+  },
+  "admin@parking-system.test": {
+    "email": "admin@parking-system.test",
+    "role": "ADMIN",
+    "fullName": "Facility Administrator",
+    "adminId": "ADMIN-001",
+    "facilityName": "Central Deck",
+    "location": "Test",
+    "department": "Parking Operations",
+    "phone": ""
+  },
+  "jones@gmail.com": {
+    "email": "jones@gmail.com",
+    "fullName": "Jones",
+    "phone": "123456783",
+    "plate": "NY-768",
+    "vehicleType": "Sedan",
+    "notes": ""
+  },
+  "parkadmin@gmail.com": {
+    "email": "parkadmin@gmail.com",
+    "role": "ADMIN",
+    "fullName": "ADMIN-01",
+    "adminId": "ADMIN-C02EF3",
+    "facilityName": "Central Deck",
+    "location": "",
+    "department": "Parking Operations",
+    "phone": ""
+  },
+  "jonesnew@gmail.com": {
+    "email": "jonesnew@gmail.com",
+    "fullName": "Jonesnew",
+    "phone": "",
+    "plate": "NY-12345",
+    "vehicleType": "Sedan",
+    "notes": "",
+    "driverLicenseNumber": "D-123",
+    "nidNumber": "N-123"
+  },
+  "newjones@gmail.com": {
+    "email": "newjones@gmail.com",
+    "fullName": "newjones",
+    "phone": "123456789",
+    "driverLicenseNumber": "D-342",
+    "nidNumber": "N-342",
+    "plate": "",
+    "vehicleType": "Sedan",
+    "notes": ""
+  }
+}

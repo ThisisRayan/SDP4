@@ -1,0 +1,260 @@
+{
+  "decks": [
+    {
+      "level": 1,
+      "zones": [
+        {
+          "name": "Zone A",
+          "code": "A",
+          "slots": [
+            {
+              "id": "A-01",
+              "type": "Standard"
+            },
+            {
+              "id": "A-02",
+              "type": "Standard"
+            },
+            {
+              "id": "A-03",
+              "type": "EV Charge"
+            },
+            {
+              "id": "A-04",
+              "type": "Standard"
+            },
+            {
+              "id": "A-05",
+              "type": "Standard"
+            },
+            {
+              "id": "A-06",
+              "type": "EV Charge"
+            },
+            {
+              "id": "A-07",
+              "type": "Standard"
+            },
+            {
+              "id": "A-08",
+              "type": "Standard"
+            },
+            {
+              "id": "L1-A-09",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-A-10",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-A-11",
+              "type": "SUV"
+            }
+          ]
+        },
+        {
+          "name": "Test Zone A",
+          "code": "TZA",
+          "slots": [
+            {
+              "id": "L1-TZA-01",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-02",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-03",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-04",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-05",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-06",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-07",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-08",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-09",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-10",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-11",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-12",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-13",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-14",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-15",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-16",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-17",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-18",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-19",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-20",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-21",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-22",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-23",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-24",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-25",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-26",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-27",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-28",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-29",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-30",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-31",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-32",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-33",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-34",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-35",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-36",
+              "type": "SUV"
+            },
+            {
+              "id": "L1-TZA-37",
+              "type": "Motorcycle"
+            },
+            {
+              "id": "L1-TZA-38",
+              "type": "EV Charge"
+            },
+            {
+              "id": "L1-TZA-39",
+              "type": "EV Charge"
+            },
+            {
+              "id": "L1-TZA-40",
+              "type": "EV Charge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "zones": [
+        {
+          "name": "Zone A",
+          "code": "ZA",
+          "slots": [
+            {
+              "id": "L2-ZA-01",
+              "type": "SUV"
+            },
+            {
+              "id": "L2-ZA-02",
+              "type": "SUV"
+            },
+            {
+              "id": "L2-ZA-03",
+              "type": "SUV"
+            },
+            {
+              "id": "L2-ZA-04",
+              "type": "SUV"
+            },
+            {
+              "id": "L2-ZA-05",
+              "type": "SUV"
+            },
+            {
+              "id": "L2-ZA-06",
+              "type": "SUV"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

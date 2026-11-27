@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parking System — Automated Parking & Gate Control</title>
+  <meta name="description"
+    content="Commercial-grade automated parking management system with QR ticketing, webcam optical gate control, and real-time bay telemetry.">
+
+  <!-- Typography: Inter, Space Grotesk, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- QR Code Engine & HTML5 Webcam Scanner -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="https://unpkg.com/html5-qrcode"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js"></script>
+
+  <script>
+    try {
+      document.documentElement.dataset.theme =
+        localStorage.getItem('parking_system_theme') === 'dark' ? 'dark' : 'light';
+    } catch {
+      document.documentElement.dataset.theme = 'light';
+    }
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- System Master Bar (Visible when logged in) -->
+  <header class="top-nav" id="mainHeader" style="display: none;">
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="brand-mark">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="5" width="20" height="14" rx="3"></rect>
+            <path d="M9 16V8h4a2.5 2.5 0 0 1 0 5H9"></path>
+          </svg>
+        </div>
+        <div class="brand-info">
+          <span class="brand-name">PARKING SYSTEM</span>
+          <span class="facility-tag" id="facilityRoleTag">Facility #04 • Central Deck</span>
+        </div>
+      </div>
+
+      <nav class="segmented-control" id="viewNav">
+        <button class="seg-btn driver-only active" data-target="driver-view" id="navDriverBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="5" y="2" width="14" height="20" rx="3"></rect>
+            <line x1="12" y1="18" x2="12.01" y2="18"></line>
+          </svg>
+          <span>Parking pass</span>
+        </button>
+
+        <button class="seg-btn driver-only" data-target="driver-map-view" id="navDriverMapBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon>
+            <line x1="8" y1="2" x2="8" y2="18"></line>
+            <line x1="16" y1="6" x2="16" y2="22"></line>
+          </svg>
+          <span>Parking Map</span>
+          <span class="live-dot-badge">Live</span>
+        </button>
+
+        <button class="seg-btn driver-only" data-target="driver-history-view" id="navDriverHistoryBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+          <span>Parking history</span>
+        </button>
+
+        <button class="seg-btn driver-only" data-target="driver-profile-view" id="navDriverProfileBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span>Profile</span>
+        </button>
+
+        <!-- Admin Only: Gate -->
+        <button class="seg-btn admin-only" data-target="gate-view" id="navGateBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+            <circle cx="12" cy="13" r="4"></circle>
+          </svg>
+          <span>Gate access</span>
+          <span class="badge-mini">Cam</span>
+        </button>
+
+        <!-- Admin Only: Bays & Telemetry -->
+        <button class="seg-btn admin-only" data-target="admin-view" id="navAdminBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="7" height="7"></rect>
+            <rect x="14" y="3" width="7" height="7"></rect>
+            <rect x="14" y="14" width="7" height="7"></rect>
+            <rect x="3" y="14" width="7" height="7"></rect>
+          </svg>
+          <span>Parking Overview and Activity</span>
+          <span class="live-dot-badge">Live</span>
+        </button>
+
+        <button class="seg-btn admin-only" data-target="edits-view" id="navEditsBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 21h16M6 17l10-10 3 3-10 10H6v-3Z"></path>
+            <path d="m14 9 3 3"></path>
+          </svg>
+          <span>Add Deck and Slots</span>
+        </button>
+
+        <button class="seg-btn admin-only" data-target="control-view" id="navControlBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 6h16M4 12h16M4 18h16"></path>
+            <circle cx="8" cy="6" r="2" fill="currentColor"></circle>
+            <circle cx="15" cy="12" r="2" fill="currentColor"></circle>
+            <circle cx="10" cy="18" r="2" fill="currentColor"></circle>
+          </svg>
+          <span>Control &amp; System Logs</span>
+        </button>
+
+        <button class="seg-btn admin-only" data-target="admin-profile-view" id="navAdminProfileBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span>Admin profile</span>
+        </button>
+      </nav>
+
+      <!-- User Profile & Session Controls -->
+      <div class="header-telemetry">
+        <button type="button" class="reset-button theme-toggle" aria-pressed="false"></button>
+        <div class="user-profile-badge" id="headerProfileTrigger" title="View your profile" role="button" tabindex="0">
+          <div class="user-avatar" id="headerUserAvatar">U</div>
+          <div class="user-meta">
+            <span class="user-email" id="headerUserEmail">user@parking-system.test</span>
+            <span class="user-role-chip" id="headerUserRole">DRIVER</span>
+          </div>
+        </div>
+        <button class="reset-button logout-btn" id="logoutBtn" title="Sign out of system">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+            <polyline points="16 17 21 12 16 7"></polyline>
+            <line x1="21" y1="12" x2="9" y2="12"></line>
+          </svg>
+          <span>Logout</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Viewports Container -->
+  <main class="viewport-wrapper">
+
+    <!-- ============================================== -->
+    <!-- 0. LOGIN PORTAL (SHOWN WHEN NOT LOGGED IN)     -->
+    <!-- ============================================== -->
+    <section class="auth-wrapper" id="auth-view">
+      <div class="auth-card">
+        <button type="button" class="reset-button theme-toggle auth-theme-toggle" aria-pressed="false"></button>
+        <div class="auth-header">
+          <div class="auth-brand-mark">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <rect x="2" y="5" width="20" height="14" rx="3"></rect>
+              <path d="M9 16V8h4a2.5 2.5 0 0 1 0 5H9"></path>
+            </svg>
+          </div>
+          <h2>Sign in to Parking System</h2>
+          <p class="auth-sub">Sign in to get a pass or manage the Central Deck.</p>
+        </div>
+
+        <form id="loginForm" class="auth-form">
+          <div class="field-item">
+            <label for="loginEmail">Email Address</label>
+            <div class="input-with-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <input type="email" id="loginEmail" placeholder="admin@parking-system.test or driver@parking-system.test" required
+                autocomplete="email">
+            </div>
+          </div>
+
+          <div class="field-item">
+            <label for="loginPassword">Password</label>
+            <div class="input-with-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+              <input type="password" id="loginPassword" placeholder="••••••••" required autocomplete="current-password">
+            </div>
+          </div>
+
+          <div class="auth-alert hidden" id="loginErrorMsg">
+            Invalid email or password. Check your credentials and try again.
+          </div>
+
+          <button type="submit" class="action-btn action-primary" id="loginSubmitBtn">
+            <span>Sign In</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </form>
+
+        <button type="button" class="auth-mode-toggle" id="showSignupBtn">Create a driver account</button>
+        <form id="signupForm" class="auth-form auth-signup-form hidden">
+          <div class="field-item">
+            <label for="signupName">Full name</label>
+            <input type="text" id="signupName" maxlength="80" autocomplete="name" required>
+          </div>
+          <div class="field-item">
+            <label for="signupEmail">Email address</label>
+            <input type="email" id="signupEmail" maxlength="254" autocomplete="email" required>
+          </div>
+          <div class="field-item">
+            <label for="signupPhone">Phone number</label>
+            <input type="tel" id="signupPhone" maxlength="32" autocomplete="tel" required>
+          </div>
+          <div class="field-item">
+            <label for="signupLicenseNumber">Driver license number</label>
+            <input type="text" id="signupLicenseNumber" maxlength="32" autocomplete="off" required>
+          </div>
+          <div class="field-item">
+            <label for="signupNidNumber">NID number</label>
+            <input type="text" id="signupNidNumber" maxlength="32" autocomplete="off" required>
+          </div>
+          <div class="field-item">
+            <label for="signupPassword">Password</label>
+            <input type="password" id="signupPassword" minlength="8" maxlength="128"
+              autocomplete="new-password" required>
+          </div>
+          <div class="auth-alert hidden" id="signupFeedback" role="status" aria-live="polite"></div>
+          <button type="submit" class="action-btn action-primary" id="signupSubmitBtn">
+            <span>Create driver account</span>
+          </button>
+          <button type="button" class="auth-mode-toggle" id="showLoginBtn">Back to sign in</button>
+        </form>
+
+        <!-- Fixed Credentials & 1-Click Quick Demo Sign-in -->
+        <div class="demo-credentials-box" id="demoCredentialsBox" hidden>
+          <div class="demo-box-head">Choose a demo account</div>
+
+          <div class="credential-row">
+            <div class="cred-info">
+              <span class="role-badge role-admin">ADMIN</span>
+              <span class="cred-text"><code>admin@parking-system.test</code> / <code>admin123</code></span>
+            </div>
+            <button type="button" class="btn-quick-fill" id="btnFillAdmin">Continue as admin</button>
+          </div>
+
+          <div class="credential-row">
+            <div class="cred-info">
+              <span class="role-badge role-user">DRIVER</span>
+              <span class="cred-text"><code>driver@parking-system.test</code> / <code>user123</code></span>
+            </div>
+            <button type="button" class="btn-quick-fill" id="btnFillDriver">Continue as driver</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- DRIVER LIVE LOT MAP VIEW                       -->
+    <!-- ============================================== -->
+    <section class="sub-view driver-only-view" id="driver-map-view">
+      <div class="surface-card user-map-surface">
+        <div class="user-map-header">
+          <div class="section-title-wrap">
+            <span class="kicker">Live Facility Availability</span>
+            <h2>Parking Deck Map</h2>
+            <p class="desc">View real-time bay status for a selected deck level and locate your assigned spot.</p>
+            <div class="field-item user-map-deck-selector">
+              <label for="driverDeckLevelSelect">Deck level</label>
+              <select id="driverDeckLevelSelect" class="clean-select"></select>
+            </div>
+          </div>
+
+          <div class="user-map-status-banner" id="userMapStatusBanner">
+            <div class="user-assigned-spot-box" id="userAssignedSpotBox">
+              <span class="spot-banner-label">YOUR ASSIGNED SPOT</span>
+              <span class="spot-banner-value" id="userAssignedSpotText">No Active Pass</span>
+            </div>
+            <div class="user-stats-mini">
+              <div class="stat-pill"><span class="pill-dot dot-green"></span> <strong id="userMapAvailCount">8</strong> Available</div>
+              <div class="stat-pill"><span class="pill-dot dot-amber"></span> <strong id="userMapOccupiedCount">0</strong> Parked</div>
+            </div>
+          </div>
+        </div>
+
+        <div id="driverParkingLotGrid"></div>
+
+        <div class="user-map-legend-bar">
+            <div class="status-legend">
+              <span class="legend-chip"><span class="dot d-green"></span> Available</span>
+              <span class="legend-chip"><span class="dot d-amber"></span> In-Transit</span>
+              <span class="legend-chip"><span class="dot d-amber"></span> Parked</span>
+              <span class="legend-chip"><span class="dot d-closed"></span> Out of service</span>
+              <span class="legend-chip my-spot-legend"><span class="dot d-myspot"></span> ★ Your Assigned Bay</span>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sub-view driver-only-view" id="driver-history-view">
+      <div class="surface-card history-surface">
+        <div class="history-heading">
+          <div class="section-title-wrap">
+            <span class="kicker">Your account</span>
+            <h2>Parking history</h2>
+            <p class="desc">Past and current visits, including bay assignment and charges.</p>
+          </div>
+          <button type="button" class="action-btn action-secondary action-sm" id="refreshHistoryBtn">
+            Refresh history
+          </button>
+        </div>
+        <div class="history-list" id="driverHistoryList" aria-live="polite">
+          <div class="history-empty">Loading your parking history...</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sub-view driver-only-view" id="driver-profile-view">
+      <div class="two-column-stage profile-stage">
+        <!-- Edit Profile Form -->
+        <div class="surface-card">
+          <div class="section-title-wrap">
+            <span class="kicker">Driver Account</span>
+            <h2>Profile &amp; Vehicles</h2>
+            <p class="desc">Manage your personal and vehicle details. These will be used to automatically fill your parking passes.</p>
+          </div>
+
+          <form id="profileForm" class="industrial-form">
+            <div class="form-grid-2">
+              <div class="field-item">
+                <label for="profileFullName">
+                  <span>Full Name</span>
+                  <span class="badge-req">Required</span>
+                </label>
+                <div class="input-with-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                  <input type="text" id="profileFullName" placeholder="e.g. Alex Morgan" required autocomplete="name">
+                </div>
+              </div>
+
+              <div class="field-item">
+                <label for="profilePhone">Phone Number</label>
+                <div class="input-with-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                  <input type="tel" id="profilePhone" placeholder="e.g. +1 (555) 234-5678" autocomplete="tel">
+                </div>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field-item">
+                <label for="profileDriverLicenseNumber">Driver License Number</label>
+                <div class="input-with-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                    <circle cx="8" cy="11" r="2"></circle>
+                    <path d="M6 16c.5-1.3 1.2-2 2-2s1.5.7 2 2M13 10h5M13 14h5"></path>
+                  </svg>
+                  <input type="text" id="profileDriverLicenseNumber" maxlength="32" autocomplete="off" required>
+                </div>
+              </div>
+              <div class="field-item">
+                <label for="profileNidNumber">NID Number</label>
+                <div class="input-with-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"></path>
+                    <path d="m9 12 2 2 4-4"></path>
+                  </svg>
+                  <input type="text" id="profileNidNumber" maxlength="32" autocomplete="off" required>
+                </div>
+              </div>
+            </div>
+
+            <div class="field-item">
+              <label for="profileEmail">Registered Email</label>
+              <div class="input-with-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <input type="email" id="profileEmail" readonly class="input-readonly">
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field-item">
+                <label for="profilePlate">
+                  <span>Primary License Plate</span>
+                  <span class="badge-req">Required</span>
+                </label>
+                <div class="input-with-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="1" y="4" width="22" height="16" rx="2"></rect>
+                    <path d="M6 10h12"></path>
+                    <path d="M6 14h4"></path>
+                  </svg>
+                  <input type="text" id="profilePlate" placeholder="e.g. NY-7842-AB" required maxlength="12" spellcheck="false">
+                </div>
+              </div>
+
+              <div class="field-item">
+                <label for="profileVehicleType">Default Vehicle Class</label>
+                <div class="input-with-icon select-wrap">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.5 2.8C2.1 11.2 2 11.6 2 12v4c0 .6.4 1 1 1h2"></path>
+                    <circle cx="7" cy="17" r="2"></circle>
+                    <circle cx="17" cy="17" r="2"></circle>
+                  </svg>
+                  <select id="profileVehicleType">
+                    <option value="Sedan">Standard Passenger</option>
+                    <option value="SUV">SUV / Crossover</option>
+                    <option value="EV Sedan">EV Sedan</option>
+                    <option value="EV SUV">EV SUV</option>
+                    <option value="Motorcycle">Motorcycle</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="field-item">
+              <label for="profileNotes">Preferences &amp; Notes</label>
+              <div class="input-with-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                  <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+                </svg>
+                <input type="text" id="profileNotes" placeholder="e.g. Ground floor or EV bay preferred">
+              </div>
+            </div>
+
+            <div class="profile-feedback-box hidden" id="profileFeedbackBox">
+              <span id="profileFeedbackMsg">Profile updated successfully!</span>
+            </div>
+
+            <button type="submit" class="action-btn action-primary" id="saveProfileBtn">
+              <span>Save Profile Changes</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
+                <polyline points="17 21 17 13 7 13 7 21"></polyline>
+                <polyline points="7 3 7 8 15 8"></polyline>
+              </svg>
+            </button>
+          </form>
+        </div>
+
+        <!-- Identity & Vehicle Preview Card -->
+        <div class="surface-card profile-preview-surface">
+          <div class="section-title-wrap">
+            <span class="kicker">Driver Credential</span>
+            <h2>Digital ID Badge</h2>
+            <p class="desc">Active profile verified on the Central Deck parking network.</p>
+          </div>
+
+          <div class="driver-id-badge-card">
+            <div class="id-badge-header">
+              <div class="id-meta">
+                <h3 id="idBadgeName">Alex Morgan</h3>
+                <span class="id-status-pill"><span class="pill-dot dot-green"></span> Verified Driver</span>
+              </div>
+            </div>
+
+            <div class="id-plate-showcase">
+              <span class="plate-country-tag">REGISTERED VEHICLE</span>
+              <span class="plate-number-lg" id="idBadgePlate">NY-7842-AB</span>
+              <span class="plate-class-tag" id="idBadgeVehicleType">SEDAN</span>
+            </div>
+
+            <div class="id-details-list">
+              <div class="id-row">
+                <span class="id-label">Phone Contact</span>
+                <span class="id-val" id="idBadgePhone">+1 (555) 234-5678</span>
+              </div>
+              <div class="id-row">
+                <span class="id-label">Preferences</span>
+                <span class="id-val" id="idBadgeNotes">None</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- 1. DRIVER SELF-SERVICE PASS PORTAL             -->
+    <!-- ============================================== -->
+    <section class="sub-view driver-only-view" id="driver-view">
+      <div class="two-column-stage">
+
+        <!-- Registration Card -->
+        <div class="surface-card">
+          <div class="section-title-wrap">
+            <span class="kicker">Driver Self-Service</span>
+            <h2>Generate Parking Pass</h2>
+            <p class="desc">Add your plate and vehicle details to get a QR code for the gate.</p>
+          </div>
+
+          <form id="passForm" class="industrial-form">
+            <div class="field-item">
+              <label for="plateNumber">
+                <span>License Plate Number</span>
+                <span class="badge-req">Required</span>
+              </label>
+              <div class="input-with-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="1" y="4" width="22" height="16" rx="2"></rect>
+                  <path d="M6 10h12"></path>
+                  <path d="M6 14h4"></path>
+                </svg>
+                <input type="text" id="plateNumber" placeholder="e.g. 7XYZ-892" required autocomplete="off"
+                  maxlength="12" spellcheck="false">
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field-item">
+                <label for="driverName">Driver Name</label>
+                <div class="input-with-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                  <input type="text" id="driverName" placeholder="e.g. Alex Morgan" autocomplete="off">
+                </div>
+              </div>
+
+              <div class="field-item">
+                <label for="vehicleType">Vehicle Class</label>
+                <div class="input-with-icon select-wrap">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.5 2.8C2.1 11.2 2 11.6 2 12v4c0 .6.4 1 1 1h2">
+                    </path>
+                    <circle cx="7" cy="17" r="2"></circle>
+                    <circle cx="17" cy="17" r="2"></circle>
+                  </svg>
+                  <select id="vehicleType">
+                    <option value="Sedan">Standard Passenger</option>
+                    <option value="SUV">SUV / Crossover</option>
+                    <option value="EV Sedan">EV Sedan</option>
+                    <option value="EV SUV">EV SUV</option>
+                    <option value="Motorcycle">Motorcycle</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Rate Schedule Card -->
+            <div class="tariff-spec">
+              <div class="tariff-col">
+                <span class="tariff-name">Standard Hourly</span>
+                <span class="tariff-rate">$2.00 <small>/ hr</small></span>
+              </div>
+              <div class="tariff-divider"></div>
+              <div class="tariff-col">
+                <span class="tariff-name">Grace Period</span>
+                <span class="tariff-rate">5 Minutes <small>Free</small></span>
+              </div>
+              <div class="tariff-divider"></div>
+              <div class="tariff-col">
+                <span class="tariff-name">Base Increment</span>
+                <span class="tariff-rate">Per Second <small>Prorated</small></span>
+              </div>
+            </div>
+
+            <button type="submit" class="action-btn action-primary" id="generatePassBtn">
+              <span>Issue Digital Pass</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+            <button type="button" class="action-btn action-autofill w-full" id="btnJumpToPassWithAutofill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 6v6a4 4 0 0 1-4 4H7l-3 3V6a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4z"></path>
+                <path d="M8 9h8M8 13h5"></path>
+              </svg>
+              <span>Autofill Parking Info (Fetched from user profile)</span>
+            </button>
+            <p class="pass-lock-notice" id="passLockNotice" aria-live="polite"></p>
+          </form>
+
+          <div class="slot-scan-entry" id="slotScanEntry" hidden>
+            <p class="desc">Scan the QR code displayed for the bay you parked in to confirm your exact spot.</p>
+            <button type="button" class="action-btn action-secondary" id="openSlotScannerBtn">
+              Scan bay QR
+            </button>
+            <div class="slot-scan-panel" id="slotScanPanel" hidden>
+              <div class="slot-camera-frame">
+                <div id="driverSlotReader"></div>
+              </div>
+              <p class="slot-scan-feedback" id="slotScanFeedback" role="status" aria-live="polite">
+                Start the camera and point it at the bay QR code.
+              </p>
+              <div class="slot-scan-actions">
+                <button type="button" class="action-btn action-primary action-sm" id="startSlotScanBtn">Start camera</button>
+                <button type="button" class="action-btn action-secondary action-sm" id="scanSlotPhotoBtn">Take photo / choose QR image</button>
+                <button type="button" class="action-btn action-secondary action-sm" id="stopSlotScanBtn">Stop camera</button>
+                <button type="button" class="action-btn action-secondary action-sm" id="closeSlotScannerBtn">Close scanner</button>
+                <input type="file" id="slotQrPhotoInput" accept="image/*" capture="environment" hidden>
+              </div>
+              <form class="slot-manual-form" id="slotManualForm">
+                <label for="slotManualInput">Or enter the manual bay code shown below its QR code</label>
+                <div class="slot-manual-entry">
+                  <input id="slotManualInput" type="text" inputmode="text" autocomplete="off" autocapitalize="characters"
+                    spellcheck="false" placeholder="BAY-1-A-01" maxlength="64" required>
+                  <button type="submit" class="action-btn action-primary action-sm" id="submitSlotManualCodeBtn">Confirm bay</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Quick Presets -->
+          <div class="test-bench">
+            <span class="test-bench-lbl">Sample vehicles</span>
+            <div class="test-chips">
+              <button type="button" class="preset-chip" data-plate="WA-9042" data-name="David Miller"
+                data-type="Sedan">WA-9042 (Sedan)</button>
+              <button type="button" class="preset-chip" data-plate="EV-5520" data-name="Elena Rostova"
+                data-type="EV Sedan">EV-5520 (EV Sedan)</button>
+              <button type="button" class="preset-chip" data-plate="TX-3118" data-name="Jordan Lee"
+                data-type="SUV">TX-3118 (SUV)</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Realistic Parking Ticket Presentation -->
+        <div class="surface-card ticket-display-surface">
+
+          <!-- Empty State -->
+          <div class="ticket-empty-banner" id="ticketEmptyState">
+            <div class="empty-icon-stencil">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </div>
+            <h3>No Pass Issued</h3>
+            <p>Your QR pass, bay assignment and parking time will appear here.</p>
+          </div>
+
+          <!-- Physical / Commercial Parking Stub Card -->
+          <div class="physical-stub hidden" id="digitalTicket">
+            <div class="stub-header">
+              <div class="stub-facility">
+                <span class="facility-city">METROPOLITAN PARKING AUTHORITY</span>
+                <span class="facility-gate">GATE TERMINAL 01 • NORTH ENTRY</span>
+              </div>
+              <div class="stub-badge" id="ticketStatusBadge">
+                <span class="stub-badge-dot"></span>
+                <span id="ticketStatusText">READY FOR SCAN</span>
+              </div>
+            </div>
+
+            <!-- Optical Barcode Section -->
+            <div class="stub-barcode-stage">
+              <div class="barcode-backing">
+                <div id="qrcodeCanvas"></div>
+              </div>
+              <div class="barcode-serial" id="ticketIdDisplay">TICKET #AP-99041</div>
+              <p class="scan-instruction">Show this QR code at the gate, then scan your bay QR after parking.</p>
+            </div>
+
+            <!-- Stub Perforation Line -->
+            <div class="stub-perforation">
+              <span class="perf-hole left"></span>
+              <span class="perf-dashes"></span>
+              <span class="perf-hole right"></span>
+            </div>
+
+            <!-- Ticket Spec Grid -->
+            <div class="stub-meta-grid">
+              <div class="stub-spec">
+                <span class="stub-label">VEHICLE PLATE</span>
+                <span class="stub-value plate-font" id="ticketPlate">---</span>
+              </div>
+              <div class="stub-spec">
+                <span class="stub-label">ASSIGNED BAY</span>
+                <span class="stub-value bay-font" id="ticketSlot">PENDING SCAN</span>
+              </div>
+              <div class="stub-spec">
+                <span class="stub-label">VEHICLE TYPE</span>
+                <span class="stub-value" id="ticketVehicleType">---</span>
+              </div>
+              <div class="stub-spec">
+                <span class="stub-label">SYSTEM STATE</span>
+                <span class="stub-value" id="ticketSessionState">Awaiting Entry</span>
+              </div>
+            </div>
+
+            <!-- Live Elapsed Clock & Fare Display -->
+            <div class="stub-meter-box">
+              <div class="meter-column">
+                <span class="meter-label" id="ticketDurationLabel">DURATION</span>
+                <span class="meter-clock" id="ticketTimerClock">00:00:00</span>
+              </div>
+              <div class="meter-divider"></div>
+              <div class="meter-column">
+                <span class="meter-label">CURRENT FARE</span>
+                <span class="meter-amount" id="ticketCurrentFare">$0.00</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- 2. GATE SCANNER (ADMIN ONLY)                   -->
+    <!-- ============================================== -->
+    <section class="sub-view admin-only-view" id="gate-view">
+      <div class="two-column-stage">
+
+        <!-- Webcam Optical Kiosk -->
+        <div class="surface-card">
+          <div class="gate-header-bar">
+            <div>
+              <span class="kicker">Station Sensor</span>
+              <h2>Gate Scanner</h2>
+            </div>
+
+            <span class="live-dot-badge">AUTO-DETECT</span>
+          </div>
+
+          <!-- Video Viewport Frame -->
+          <div class="viewfinder-chassis">
+            <div id="reader" class="html5-camera-mount"></div>
+
+            <div class="viewfinder-standby" id="cameraFallback">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                <circle cx="12" cy="13" r="4"></circle>
+              </svg>
+              <span id="cameraStatusText">Camera is off</span>
+              <button class="action-btn action-secondary action-sm" id="startCamBtn">Turn on camera</button>
+            </div>
+
+            <!-- Optical Crosshair Overlays -->
+            <div class="reticle-frame" id="scannerReticle">
+              <div class="corner-bracket c-tl"></div>
+              <div class="corner-bracket c-tr"></div>
+              <div class="corner-bracket c-bl"></div>
+              <div class="corner-bracket c-br"></div>
+            </div>
+          </div>
+
+          <!-- Scanner Toolbar -->
+          <div class="scanner-action-bar">
+            <button class="action-btn action-secondary action-sm" id="stopCamBtn">Turn off camera</button>
+
+            <button class="action-btn action-accent action-sm" id="virtualScanBtn"
+              title="Test scan current pass without webcam">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+              <span>Simulate Scan Active Pass</span>
+            </button>
+          </div>
+
+          <!-- Scan Status Notice Box -->
+          <div class="detection-notice" id="scanFeedbackBanner">
+            <div class="notice-icon" id="feedbackIcon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="16" x2="12" y2="12"></line>
+                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+              </svg>
+            </div>
+            <div class="notice-body">
+              <div class="notice-heading" id="feedbackTitle">Scanner Operational</div>
+              <div class="notice-sub" id="feedbackMsg">Align driver QR pass code inside the optical crosshairs</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Realistic Barrier Gate Actuator -->
+        <div class="surface-card">
+          <div class="section-title-wrap">
+            <span class="kicker">Electro-Mechanical Control</span>
+            <h2>Boom Barrier Actuator</h2>
+            <p class="desc">90° servo positioning arm, gantry signals, and vehicle passing telemetry.</p>
+          </div>
+
+          <!-- Realistic Gate Visual Stage -->
+          <div class="industrial-gate-scene">
+            <div class="gantry-assembly">
+
+              <!-- Industrial Signal Light -->
+              <div class="signal-housing">
+                <div class="signal-head">
+                  <div class="signal-lens lens-red active" id="gateLightRed"></div>
+                  <div class="signal-lens lens-green" id="gateLightGreen"></div>
+                </div>
+                <div class="signal-pole"></div>
+              </div>
+
+              <!-- Barrier Pedestal Motor Cabinet -->
+              <div class="pedestal-cabinet">
+                <div class="cabinet-vents">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="cabinet-brand">SERVO-SYS</div>
+                <div class="motor-spindle">
+                  <div class="boom-arm" id="barrierArm">
+                    <div class="chevron c-1"></div>
+                    <div class="chevron c-2"></div>
+                    <div class="chevron c-3"></div>
+                    <div class="chevron c-4"></div>
+                    <div class="chevron c-5"></div>
+                    <div class="chevron c-6"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Pavement & Ground Induction Loop -->
+              <div class="asphalt-bed">
+                <div class="induction-loop-marking"></div>
+                <div class="lane-car-sprite" id="roadCarIndicator">
+                  <span class="car-badge">VEHICLE TRANSIT</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Actuator Telemetry Readout -->
+          <div class="actuator-telemetry-grid">
+            <div class="telemetry-node">
+              <span class="tn-label">ARM POSITION</span>
+              <span class="tn-value state-closed" id="gateStateText">0° (CLOSED)</span>
+            </div>
+            <div class="telemetry-node">
+              <span class="tn-label">TERMINAL ROUTE</span>
+              <span class="tn-value" id="activeGateModeText">AUTO-DETECT</span>
+            </div>
+            <div class="telemetry-node">
+              <span class="tn-label">AUTO-DESCENT</span>
+              <span class="tn-value" id="gateTimerText">STANDBY</span>
+            </div>
+          </div>
+
+          <!-- Manual Engineering Overrides -->
+          <div class="manual-bench-bar">
+            <span class="manual-bench-title">Manual Actuator Override:</span>
+            <div class="bench-buttons">
+              <button class="action-btn action-secondary action-sm" id="manualOpenGateBtn">Raise Arm (Open)</button>
+              <button class="action-btn action-secondary action-sm" id="manualCloseGateBtn">Lower Arm (Close)</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- 3. BAYS & TELEMETRY (ADMIN ONLY)               -->
+    <!-- ============================================== -->
+    <section class="sub-view admin-only-view" id="admin-view">
+      <div class="admin-stack">
+
+        <!-- Summary Metric Cards -->
+        <div class="kpi-deck">
+          <div class="kpi-card">
+            <div class="kpi-meta">
+              <span class="kpi-title">AVAILABLE BAYS</span>
+              <span class="kpi-number text-green" id="statAvailableSlots">8</span>
+            </div>
+            <div class="kpi-icon-wrap ic-green">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-meta">
+              <span class="kpi-title">IN-TRANSIT / RESERVED</span>
+              <span class="kpi-number text-amber" id="statBookedSlots">0</span>
+            </div>
+            <div class="kpi-icon-wrap ic-amber">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-meta">
+              <span class="kpi-title">OCCUPIED BAYS</span>
+              <span class="kpi-number text-rose" id="statParkedSlots">0</span>
+            </div>
+            <div class="kpi-icon-wrap ic-rose">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-meta">
+              <span class="kpi-title">TOTAL REVENUE</span>
+              <span class="kpi-number text-blue" id="statRevenue">$0.00</span>
+            </div>
+            <div class="kpi-icon-wrap ic-blue">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="1" x2="12" y2="23"></line>
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blueprint & Telemetry Grid -->
+        <div class="lot-map-layout">
+
+          <!-- Architectural Parking Bay Map -->
+          <div class="surface-card">
+            <div class="parking-map-toolbar">
+              <div class="field-item parking-level-selector">
+                <label for="lotDeckLevelSelect">Deck level</label>
+                <select id="lotDeckLevelSelect" class="clean-select"></select>
+              </div>
+              <div class="field-item parking-overview-search">
+                <label for="parkingOverviewSearch">Search bays and vehicle activity</label>
+                <input type="search" id="parkingOverviewSearch" class="clean-search"
+                  placeholder="Bay, plate, ticket, vehicle, or status">
+              </div>
+              <div class="status-legend parking-map-legend">
+                <span class="legend-chip"><span class="dot d-green"></span> Available</span>
+                <span class="legend-chip"><span class="dot d-amber"></span> In-Transit</span>
+                <span class="legend-chip"><span class="dot d-amber"></span> Parked</span>
+                <span class="legend-chip"><span class="dot d-closed"></span> Out of service</span>
+              </div>
+            </div>
+            <p class="parking-level-feedback" id="parkingLevelFeedback" role="status" aria-live="polite"></p>
+            <div id="parkingLotGrid"></div>
+          </div>
+
+        </div>
+
+        <!-- Database Ledger Table -->
+        <div class="surface-card">
+          <div class="activity-ledger-toolbar">
+            <div class="section-title-wrap">
+              <span class="kicker">Facility Database</span>
+              <h3>Vehicle Activity & Payment Ledger</h3>
+            </div>
+            <div class="field-item activity-ledger-search">
+              <label for="activityLedgerSearch">Search vehicle activity</label>
+              <input type="search" id="activityLedgerSearch" class="clean-search"
+                placeholder="Ticket, plate, driver, bay, or status">
+            </div>
+          </div>
+          <div class="clean-table-scroller activity-ledger-scroller">
+            <table class="activity-table">
+              <thead>
+                <tr>
+                  <th>TICKET ID</th>
+                  <th>PLATE NUMBER</th>
+                  <th>CLASS</th>
+                  <th>ASSIGNED BAY</th>
+                  <th>ENTRY TIME</th>
+                  <th>STATUS</th>
+                  <th>DURATION</th>
+                  <th>TOTAL</th>
+                  <th>DISPATCH</th>
+                </tr>
+              </thead>
+              <tbody id="sessionTableBody">
+                <!-- Dynamically populated -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="sub-view admin-only-view" id="admin-profile-view">
+      <div class="surface-card admin-profile-surface">
+        <div class="section-title-wrap">
+          <span class="kicker">Administrator account</span>
+          <h2>Admin profile</h2>
+          <p class="desc">Manage the administrator identity and facility contact details.</p>
+        </div>
+        <form id="adminProfileForm" class="industrial-form admin-profile-form">
+          <div class="form-grid-2">
+            <div class="field-item">
+              <label for="adminProfileName">Admin name</label>
+              <input type="text" id="adminProfileName" maxlength="80" autocomplete="name" required>
+            </div>
+            <div class="field-item">
+              <label for="adminProfileId">Admin ID</label>
+              <input type="text" id="adminProfileId" maxlength="32" required>
+            </div>
+            <div class="field-item">
+              <label for="adminFacilityName">Facility name</label>
+              <input type="text" id="adminFacilityName" maxlength="80" required>
+            </div>
+            <div class="field-item">
+              <label for="adminFacilityLocation">Facility location</label>
+              <input type="text" id="adminFacilityLocation" maxlength="120" placeholder="City, region or street address" required>
+            </div>
+            <div class="field-item">
+              <label for="adminDepartment">Department</label>
+              <input type="text" id="adminDepartment" maxlength="80">
+            </div>
+            <div class="field-item">
+              <label for="adminProfilePhone">Contact phone</label>
+              <input type="tel" id="adminProfilePhone" maxlength="32" autocomplete="tel">
+            </div>
+            <div class="field-item">
+              <label for="adminProfileEmail">Admin email</label>
+              <input type="email" id="adminProfileEmail" readonly class="input-readonly">
+            </div>
+          </div>
+          <button type="submit" class="action-btn action-primary">
+            <span>Save admin profile</span>
+          </button>
+          <p class="facility-edit-feedback" id="adminProfileFeedback" role="status" aria-live="polite"></p>
+        </form>
+        <div class="restricted-admin-controls" id="restrictedAdminControls" hidden>
+          <section class="demo-account-settings">
+            <div class="section-title-wrap">
+              <span class="kicker">Sign-in settings</span>
+              <h3>Demo accounts</h3>
+              <p class="desc">When enabled, demo credentials appear on the sign-in page and demo logins are allowed.</p>
+              <p class="desc">Demo access and administrator creation are reserved for parkadmin@gmail.com.</p>
+            </div>
+            <label class="demo-account-toggle" for="enableDemoAccounts">
+              <input type="checkbox" id="enableDemoAccounts">
+              <span>Enable DEMO user and admin</span>
+            </label>
+            <p class="facility-edit-feedback" id="demoAccountsFeedback" role="status" aria-live="polite"></p>
+          </section>
+          <form id="createAdminForm" class="industrial-form create-admin-form">
+            <div class="section-title-wrap">
+              <span class="kicker">Administrator access</span>
+              <h3>Create administrator account</h3>
+              <p class="desc">Only parkadmin@gmail.com can create another administrator account.</p>
+            </div>
+            <div class="form-grid-2">
+              <div class="field-item">
+                <label for="createAdminName">Admin name</label>
+                <input type="text" id="createAdminName" maxlength="80" autocomplete="name" required>
+              </div>
+              <div class="field-item">
+                <label for="createAdminEmail">Admin email</label>
+                <input type="email" id="createAdminEmail" maxlength="254" autocomplete="email" required>
+              </div>
+              <div class="field-item">
+                <label for="createAdminPassword">Initial password</label>
+                <input type="password" id="createAdminPassword" minlength="8" maxlength="128"
+                  autocomplete="new-password" required>
+              </div>
+            </div>
+            <button type="submit" class="action-btn action-secondary">
+              <span>Create admin account</span>
+            </button>
+            <p class="facility-edit-feedback" id="createAdminFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="sub-view admin-only-view" id="edits-view">
+      <div class="surface-card facility-editor-surface">
+        <div class="section-title-wrap">
+          <span class="kicker">Facility configuration</span>
+          <h2>Add Deck and Slots</h2>
+          <p class="desc">Add deck levels, parking zones, and typed bays. New bays are available to the gate and live maps as soon as they are saved.</p>
+        </div>
+
+        <div class="facility-edit-forms">
+          <form id="addDeckForm" class="facility-edit-form">
+            <div class="facility-edit-heading">
+              <h3>Add deck level</h3>
+              <p>Create a level and its first zone.</p>
+            </div>
+            <div class="form-grid-2">
+              <div class="field-item">
+                <label for="newDeckLevel">Deck level</label>
+                <input type="number" id="newDeckLevel" min="1" max="99" step="1" value="2" required>
+              </div>
+              <div class="field-item">
+                <label for="newDeckZoneName">First zone name</label>
+                <input type="text" id="newDeckZoneName" maxlength="40" placeholder="e.g. North Garage" required>
+              </div>
+            </div>
+            <button type="submit" class="action-btn action-primary">
+              <span>Add deck and zone</span>
+            </button>
+          </form>
+
+          <form id="addZoneForm" class="facility-edit-form">
+            <div class="facility-edit-heading">
+              <h3>Add zone</h3>
+              <p>Extend an existing deck with another named zone.</p>
+            </div>
+            <div class="form-grid-2">
+              <div class="field-item">
+                <label for="editZoneDeckLevel">Deck level</label>
+                <select id="editZoneDeckLevel" required></select>
+              </div>
+              <div class="field-item">
+                <label for="newZoneName">Zone name</label>
+                <input type="text" id="newZoneName" maxlength="40" placeholder="e.g. South Wing" required>
+              </div>
+            </div>
+            <button type="submit" class="action-btn action-primary">
+              <span>Add zone</span>
+            </button>
+          </form>
+
+          <form id="addSlotsForm" class="facility-edit-form">
+            <div class="facility-edit-heading">
+              <h3>Add parking bays</h3>
+              <p>Choose where bays belong, their vehicle class, and how many to create.</p>
+            </div>
+            <div class="form-grid-2">
+              <div class="field-item">
+                <label for="editSlotsDeckLevel">Deck level</label>
+                <select id="editSlotsDeckLevel" required></select>
+              </div>
+              <div class="field-item">
+                <label for="editSlotsZone">Zone</label>
+                <select id="editSlotsZone" required></select>
+              </div>
+              <div class="field-item">
+                <label for="editSlotsType">Bay type</label>
+                <select id="editSlotsType" required>
+                  <option value="Standard">Standard</option>
+                  <option value="Sedan">Sedan</option>
+                  <option value="SUV">SUV / Crossover</option>
+                  <option value="EV Charge">EV charging</option>
+                  <option value="Motorcycle">Motorcycle</option>
+                </select>
+              </div>
+              <div class="field-item">
+                <label for="editSlotsCount">Number of bays</label>
+                <input type="number" id="editSlotsCount" min="1" max="50" step="1" value="4" required>
+              </div>
+            </div>
+            <button type="submit" class="action-btn action-primary">
+              <span>Add bays</span>
+            </button>
+          </form>
+        </div>
+
+        <p class="facility-edit-feedback" id="facilityEditFeedback" role="status" aria-live="polite"></p>
+        <section class="facility-layout-manager" aria-labelledby="facilityManagerTitle">
+          <div class="facility-manager-heading">
+            <div>
+              <span class="kicker">Manage existing layout</span>
+              <h3 id="facilityManagerTitle">Select a deck and zone</h3>
+            </div>
+            <div class="facility-manager-selectors">
+              <div class="field-item">
+                <label for="facilityDeckSelect">Deck level</label>
+                <select id="facilityDeckSelect"></select>
+              </div>
+              <div class="field-item">
+                <label for="facilityZoneSelect">Zone</label>
+                <select id="facilityZoneSelect"></select>
+              </div>
+              <button type="button" class="action-btn action-secondary" id="loadFacilityZoneBtn">Load zone</button>
+            </div>
+          </div>
+          <div class="facility-layout-summary" id="facilityLayoutSummary" aria-live="polite">
+            <p class="facility-manager-empty">Choose a deck and zone, then load its bays.</p>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="sub-view admin-only-view" id="control-view">
+      <div class="control-view-grid">
+        <div class="surface-card">
+          <div class="section-title-wrap">
+            <span class="kicker">Live equipment</span>
+            <h2>Bay sensor status</h2>
+            <p class="desc">Offline sensors close their bays to new arrivals. Reopen a bay only when it is ready.</p>
+          </div>
+          <div class="field-item sensor-deck-filter">
+            <label for="sensorDeckLevelSelect">Control bays on deck</label>
+            <select id="sensorDeckLevelSelect" class="clean-select"></select>
+          </div>
+          <form class="sensor-search" id="sensorSearchForm" role="search">
+            <label class="visually-hidden" for="sensorSearchInput">Search bay sensors</label>
+            <input type="search" id="sensorSearchInput" placeholder="Search bay, sensor, or status">
+            <button type="submit" class="action-btn action-secondary action-sm" aria-label="Search sensors">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="m20 20-4-4"></path>
+              </svg>
+              <span>Search</span>
+            </button>
+          </form>
+          <p class="sensor-search-count" id="sensorSearchCount" aria-live="polite"></p>
+          <div class="sensor-health-list" id="sensorHealthList" aria-live="polite">
+            <p class="history-empty">Loading sensor status...</p>
+          </div>
+        </div>
+
+        <div class="surface-card">
+          <div class="terminal-header-row">
+            <div>
+              <span class="kicker">Serial Stream</span>
+              <h2>System Logs</h2>
+            </div>
+            <button class="btn-clear-stream" id="clearLogBtn">Clear Log</button>
+          </div>
+          <div class="stream-console" id="telemetryTerminal">
+            <div class="stream-line sys">[SYSTEM] ESP32 CAN-Bus controller initialized. All 8 Ultrasonic nodes online.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <dialog class="slot-qr-dialog" id="slotQrDialog" aria-labelledby="slotQrTitle">
+    <div class="slot-qr-dialog-content">
+      <button type="button" class="slot-qr-close" id="closeSlotQrDialog" aria-label="Close bay QR code">×</button>
+      <span class="kicker">Unique bay identifier</span>
+      <h2 id="slotQrTitle">Bay QR Code</h2>
+      <p class="desc" id="slotQrDescription"></p>
+      <div class="slot-qr-code-backing">
+        <div id="slotQrCode"></div>
+      </div>
+      <p class="slot-qr-code-label">Manual bay code</p>
+      <code class="slot-manual-code" id="slotManualCode"></code>
+      <p class="slot-qr-instruction" id="slotQrInstruction">Scan this code from the driver app after parking in this bay.</p>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

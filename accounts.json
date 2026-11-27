@@ -1,0 +1,30 @@
+{
+  "jones@gmail.com": {
+    "email": "jones@gmail.com",
+    "name": "Jones",
+    "role": "USER",
+    "passwordSalt": "60d00da02293f7ea80d97c3383615f4f",
+    "passwordHash": "ac61f40c2fc42be18ec1e20a90d2f8afde85f8859865143d39e051962ffbbf25c2021bdbfe18854b8aebbbd1f5d34e3aac923a134f4da7297479bdac46023ce3"
+  },
+  "parkadmin@gmail.com": {
+    "email": "parkadmin@gmail.com",
+    "name": "ADMIN-01",
+    "role": "ADMIN",
+    "passwordSalt": "bfae5c75fc94ce3ddea6ac55f6618786",
+    "passwordHash": "780a56e848a6a5409c11351397fe625e37532c862ad81baf194129c36c991a8023c8a5d692d7dfd13aa401a05bd07fe8fddbf275b9f94e5bb3abc9b05d487957"
+  },
+  "jonesnew@gmail.com": {
+    "email": "jonesnew@gmail.com",
+    "name": "Jonesnew",
+    "role": "USER",
+    "passwordSalt": "7cbc3decc4766e2a13583e4659e01cc1",
+    "passwordHash": "39c3c54f6d6b30f46bc76dc66af1e1b05a52c2c00b66f90843aac50183840b4d658c986c0361669cca69ba06e5745ed28226afbf9ee76ccd4f74c4836f1d3f4c"
+  },
+  "newjones@gmail.com": {
+    "email": "newjones@gmail.com",
+    "name": "newjones",
+    "role": "USER",
+    "passwordSalt": "e6c3a506036575fe3cf22db9ca1e7c30",
+    "passwordHash": "0d40a1a1a836ee33e2457910c64142ecb54e20beaef2de702e608fb14be10420def2964deafeecde22c1a756afe326fa88f6b327dfbe7f10a8df347334ba65f1"
+  }
+}
