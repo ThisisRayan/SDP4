@@ -101,7 +101,7 @@
             <rect x="14" y="14" width="7" height="7"></rect>
             <rect x="3" y="14" width="7" height="7"></rect>
           </svg>
-          <span>Parking Overview and Activity</span>
+          <span>Overview &amp; Activity</span>
           <span class="live-dot-badge">Live</span>
         </button>
 
@@ -222,6 +222,16 @@
             <input type="email" id="signupEmail" maxlength="254" autocomplete="email" required>
           </div>
           <div class="field-item">
+            <label for="signupPassword">Password</label>
+            <input type="password" id="signupPassword" minlength="8" maxlength="128"
+              autocomplete="new-password" required>
+          </div>
+          <div class="field-item">
+            <label for="signupConfirmPassword">Confirm password</label>
+            <input type="password" id="signupConfirmPassword" minlength="8" maxlength="128"
+              autocomplete="new-password" required>
+          </div>
+          <div class="field-item">
             <label for="signupPhone">Phone number</label>
             <input type="tel" id="signupPhone" maxlength="32" autocomplete="tel" required>
           </div>
@@ -232,11 +242,6 @@
           <div class="field-item">
             <label for="signupNidNumber">NID number</label>
             <input type="text" id="signupNidNumber" maxlength="32" autocomplete="off" required>
-          </div>
-          <div class="field-item">
-            <label for="signupPassword">Password</label>
-            <input type="password" id="signupPassword" minlength="8" maxlength="128"
-              autocomplete="new-password" required>
           </div>
           <div class="auth-alert hidden" id="signupFeedback" role="status" aria-live="polite"></div>
           <button type="submit" class="action-btn action-primary" id="signupSubmitBtn">
@@ -401,7 +406,7 @@
               </div>
             </div>
 
-            <div class="form-grid-2">
+            <div class="profile-vehicle-grid">
               <div class="field-item">
                 <label for="profilePlate">
                   <span>Primary License Plate</span>
@@ -418,6 +423,41 @@
               </div>
 
               <div class="field-item">
+                <label for="profileManufacturer">Vehicle Manufacturer</label>
+                <div class="input-with-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 13h2l2-5h10l2 5h2v6h-2v-2H5v2H3z"></path>
+                    <circle cx="7" cy="16" r="1"></circle>
+                    <circle cx="17" cy="16" r="1"></circle>
+                  </svg>
+                  <input type="text" id="profileManufacturer" list="vehicleManufacturerOptions" placeholder="e.g. Toyota" maxlength="80" autocomplete="off">
+                  <datalist id="vehicleManufacturerOptions">
+                    <option value="Toyota"></option>
+                    <option value="Honda"></option>
+                    <option value="Nissan"></option>
+                    <option value="Hyundai"></option>
+                    <option value="Kia"></option>
+                    <option value="Suzuki"></option>
+                    <option value="Mitsubishi"></option>
+                    <option value="Mazda"></option>
+                    <option value="Ford"></option>
+                    <option value="Chevrolet"></option>
+                    <option value="BMW"></option>
+                    <option value="Mercedes-Benz"></option>
+                    <option value="Volkswagen"></option>
+                    <option value="Audi"></option>
+                    <option value="Tesla"></option>
+                    <option value="BYD"></option>
+                    <option value="Tata"></option>
+                    <option value="Mahindra"></option>
+                    <option value="Isuzu"></option>
+                    <option value="Subaru"></option>
+                    <option value="Lexus"></option>
+                  </datalist>
+                </div>
+              </div>
+
+              <div class="field-item">
                 <label for="profileVehicleType">Default Vehicle Class</label>
                 <div class="input-with-icon select-wrap">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -426,15 +466,59 @@
                     <circle cx="17" cy="17" r="2"></circle>
                   </svg>
                   <select id="profileVehicleType">
-                    <option value="Sedan">Standard Passenger</option>
+                    <option value="Sedan">Sedan</option>
                     <option value="SUV">SUV / Crossover</option>
                     <option value="EV Sedan">EV Sedan</option>
                     <option value="EV SUV">EV SUV</option>
                     <option value="Motorcycle">Motorcycle</option>
+                    <option value="EV Motorcycle">EV Motorcycle</option>
                   </select>
                 </div>
               </div>
             </div>
+
+            <section class="ev-early-booking-settings" id="evEarlyBookingSettings" hidden>
+              <label class="ev-early-booking-toggle" for="profileEvEarlyBookingEnabled">
+                <input type="checkbox" id="profileEvEarlyBookingEnabled">
+                <span>
+                  <strong>Enable EV early booking</strong>
+                  <small>Reserve an EV bay for your vehicle before arriving. Your 3 booking lives reset each month; a missed arrival costs one life and starts a 5-minute booking cooldown.</small>
+                </span>
+              </label>
+              <p class="ev-booking-lives" id="evBookingLives" aria-live="polite">Loading monthly booking lives…</p>
+              <div class="ev-booking-life-purchase" id="evBookingLifePurchase" hidden>
+                <p class="ev-booking-life-purchase-copy">
+                  All three lives have been used. Restore all 3 for <strong>৳100</strong> with a card or mobile financial service.
+                </p>
+                <button type="button" class="action-btn action-primary" id="buyEvBookingLivesBtn">
+                  Restore 3 lives — ৳100
+                </button>
+                <div class="ev-booking-life-payment-options" id="evBookingLifePaymentOptions" hidden>
+                  <div class="payment-provider-group">
+                    <h4>Bank card</h4>
+                    <div class="payment-provider-grid">
+                      <button type="button" class="payment-provider-btn" data-ev-life-provider="VISA">VISA</button>
+                      <button type="button" class="payment-provider-btn" data-ev-life-provider="MASTERCARD">Mastercard</button>
+                      <button type="button" class="payment-provider-btn" data-ev-life-provider="AMEX">AMEX</button>
+                    </div>
+                  </div>
+                  <div class="payment-provider-group">
+                    <h4>Mobile financial service</h4>
+                    <div class="payment-provider-grid">
+                      <button type="button" class="payment-provider-btn" data-ev-life-provider="BKASH">bKash</button>
+                      <button type="button" class="payment-provider-btn" data-ev-life-provider="ROCKET">Rocket</button>
+                      <button type="button" class="payment-provider-btn" data-ev-life-provider="NAGAD">Nagad</button>
+                      <button type="button" class="payment-provider-btn" data-ev-life-provider="UPAY">upay</button>
+                    </div>
+                  </div>
+                  <p class="payment-demo-notice">
+                    Demo checkout only: no real money is charged, and no card or wallet details are collected.
+                  </p>
+                  <button type="button" class="payment-back-btn" id="cancelEvBookingLifePurchaseBtn">Cancel</button>
+                </div>
+              </div>
+              <p class="payment-feedback ev-booking-life-purchase-feedback" id="evBookingLifePurchaseFeedback" role="status" hidden></p>
+            </section>
 
             <div class="field-item">
               <label for="profileNotes">Preferences &amp; Notes</label>
@@ -485,6 +569,10 @@
             </div>
 
             <div class="id-details-list">
+              <div class="id-row">
+                <span class="id-label">Manufacturer</span>
+                <span class="id-val" id="idBadgeManufacturer">Not provided</span>
+              </div>
               <div class="id-row">
                 <span class="id-label">Phone Contact</span>
                 <span class="id-val" id="idBadgePhone">+1 (555) 234-5678</span>
@@ -554,11 +642,12 @@
                     <circle cx="17" cy="17" r="2"></circle>
                   </svg>
                   <select id="vehicleType">
-                    <option value="Sedan">Standard Passenger</option>
+                    <option value="Sedan">Sedan</option>
                     <option value="SUV">SUV / Crossover</option>
                     <option value="EV Sedan">EV Sedan</option>
                     <option value="EV SUV">EV SUV</option>
                     <option value="Motorcycle">Motorcycle</option>
+                    <option value="EV Motorcycle">EV Motorcycle</option>
                   </select>
                 </div>
               </div>
@@ -568,17 +657,11 @@
             <div class="tariff-spec">
               <div class="tariff-col">
                 <span class="tariff-name">Standard Hourly</span>
-                <span class="tariff-rate">$2.00 <small>/ hr</small></span>
+                <span class="tariff-rate">৳30.00 <small>/ hr</small></span>
               </div>
-              <div class="tariff-divider"></div>
               <div class="tariff-col">
                 <span class="tariff-name">Grace Period</span>
                 <span class="tariff-rate">5 Minutes <small>Free</small></span>
-              </div>
-              <div class="tariff-divider"></div>
-              <div class="tariff-col">
-                <span class="tariff-name">Base Increment</span>
-                <span class="tariff-rate">Per Second <small>Prorated</small></span>
               </div>
             </div>
 
@@ -600,33 +683,10 @@
           </form>
 
           <div class="slot-scan-entry" id="slotScanEntry" hidden>
-            <p class="desc">Scan the QR code displayed for the bay you parked in to confirm your exact spot.</p>
+            <p class="desc">Tap the bay you parked in on the map to open the camera and confirm your exact spot.</p>
             <button type="button" class="action-btn action-secondary" id="openSlotScannerBtn">
               Scan bay QR
             </button>
-            <div class="slot-scan-panel" id="slotScanPanel" hidden>
-              <div class="slot-camera-frame">
-                <div id="driverSlotReader"></div>
-              </div>
-              <p class="slot-scan-feedback" id="slotScanFeedback" role="status" aria-live="polite">
-                Start the camera and point it at the bay QR code.
-              </p>
-              <div class="slot-scan-actions">
-                <button type="button" class="action-btn action-primary action-sm" id="startSlotScanBtn">Start camera</button>
-                <button type="button" class="action-btn action-secondary action-sm" id="scanSlotPhotoBtn">Take photo / choose QR image</button>
-                <button type="button" class="action-btn action-secondary action-sm" id="stopSlotScanBtn">Stop camera</button>
-                <button type="button" class="action-btn action-secondary action-sm" id="closeSlotScannerBtn">Close scanner</button>
-                <input type="file" id="slotQrPhotoInput" accept="image/*" capture="environment" hidden>
-              </div>
-              <form class="slot-manual-form" id="slotManualForm">
-                <label for="slotManualInput">Or enter the manual bay code shown below its QR code</label>
-                <div class="slot-manual-entry">
-                  <input id="slotManualInput" type="text" inputmode="text" autocomplete="off" autocapitalize="characters"
-                    spellcheck="false" placeholder="BAY-1-A-01" maxlength="64" required>
-                  <button type="submit" class="action-btn action-primary action-sm" id="submitSlotManualCodeBtn">Confirm bay</button>
-                </div>
-              </form>
-            </div>
           </div>
 
           <!-- Quick Presets -->
@@ -717,10 +777,67 @@
               </div>
               <div class="meter-divider"></div>
               <div class="meter-column">
-                <span class="meter-label">CURRENT FARE</span>
-                <span class="meter-amount" id="ticketCurrentFare">$0.00</span>
+                <span class="meter-label" id="ticketFareLabel">CURRENT FARE</span>
+                <span class="meter-amount" id="ticketCurrentFare">৳0.00</span>
               </div>
             </div>
+
+            <section class="ticket-payment-panel" id="ticketPaymentPanel" hidden aria-live="polite">
+              <div class="ticket-payment-heading">
+                <span class="kicker">Exit payment</span>
+                <h3 id="ticketPaymentTitle">Payment required</h3>
+                <p id="ticketPaymentDescription">Choose how you would like to pay your final parking fare.</p>
+              </div>
+              <div class="payment-amount-row">
+                <span>Amount due</span>
+                <strong id="ticketPaymentAmount">৳0.00</strong>
+              </div>
+              <p class="payment-demo-notice">Demo only — no real card details, mobile wallet credentials, or money are collected.</p>
+
+              <div class="payment-method-choices" id="paymentMethodChoices">
+                <button type="button" class="payment-method-btn" id="chooseCashPaymentBtn">
+                  <span class="payment-method-icon" aria-hidden="true">৳</span>
+                  <span><strong>Cash</strong><small>Pay at the exit counter</small></span>
+                </button>
+                <button type="button" class="payment-method-btn" id="chooseOnlinePaymentBtn">
+                  <span class="payment-method-icon" aria-hidden="true">↗</span>
+                  <span><strong>Online payment</strong><small>Card or mobile financial service</small></span>
+                </button>
+              </div>
+
+              <div class="cash-payment-confirmation" id="cashPaymentConfirmation" hidden>
+                <p>Hand the fare to the attendant, then confirm cash received to complete this demo payment.</p>
+                <button type="button" class="action-btn action-primary" id="confirmCashPaymentBtn">Confirm cash received</button>
+                <button type="button" class="payment-back-btn" data-payment-back>Choose another method</button>
+              </div>
+
+              <div class="online-payment-options" id="onlinePaymentOptions" hidden>
+                <div class="payment-provider-group">
+                  <h4>Bank card</h4>
+                  <div class="payment-provider-grid">
+                    <button type="button" class="payment-provider-btn" data-payment-provider="VISA">VISA</button>
+                    <button type="button" class="payment-provider-btn" data-payment-provider="MASTERCARD">Mastercard</button>
+                    <button type="button" class="payment-provider-btn" data-payment-provider="AMEX">AMEX</button>
+                  </div>
+                </div>
+                <div class="payment-provider-group">
+                  <h4>Mobile financial service</h4>
+                  <div class="payment-provider-grid">
+                    <button type="button" class="payment-provider-btn" data-payment-provider="BKASH">bKash</button>
+                    <button type="button" class="payment-provider-btn" data-payment-provider="ROCKET">Rocket</button>
+                    <button type="button" class="payment-provider-btn" data-payment-provider="NAGAD">Nagad</button>
+                    <button type="button" class="payment-provider-btn" data-payment-provider="UPAY">upay</button>
+                  </div>
+                </div>
+                <button type="button" class="payment-back-btn" data-payment-back>Choose another method</button>
+              </div>
+
+              <p class="payment-feedback" id="ticketPaymentFeedback" role="status"></p>
+              <div class="payment-receipt" id="ticketPaymentReceipt" hidden>
+                <strong>Payment complete</strong>
+                <span id="ticketPaymentReceiptDetails"></span>
+              </div>
+            </section>
           </div>
 
         </div>
@@ -921,18 +1038,20 @@
             </div>
           </div>
 
-          <div class="kpi-card">
-            <div class="kpi-meta">
+          <button type="button" class="kpi-card kpi-card-action" id="openRevenueDetailsBtn"
+            aria-label="Open detailed revenue report">
+            <span class="kpi-meta">
               <span class="kpi-title">TOTAL REVENUE</span>
-              <span class="kpi-number text-blue" id="statRevenue">$0.00</span>
-            </div>
-            <div class="kpi-icon-wrap ic-blue">
+              <span class="kpi-number text-blue" id="statRevenue">৳0.00</span>
+              <span class="kpi-action-hint">View revenue details</span>
+            </span>
+            <span class="kpi-icon-wrap ic-blue">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <line x1="12" y1="1" x2="12" y2="23"></line>
                 <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
               </svg>
-            </div>
-          </div>
+            </span>
+          </button>
         </div>
 
         <!-- Blueprint & Telemetry Grid -->
@@ -967,7 +1086,7 @@
         <div class="surface-card">
           <div class="activity-ledger-toolbar">
             <div class="section-title-wrap">
-              <span class="kicker">Facility Database</span>
+              <span class="kicker">History</span>
               <h3>Vehicle Activity & Payment Ledger</h3>
             </div>
             <div class="field-item activity-ledger-search">
@@ -998,6 +1117,87 @@
           </div>
         </div>
 
+      </div>
+    </section>
+
+    <section class="sub-view admin-only-view" id="revenue-detail-view">
+      <div class="admin-stack revenue-report">
+        <header class="surface-card revenue-report-header">
+          <div class="section-title-wrap">
+            <span class="kicker">Admin finance</span>
+            <h2>Revenue details</h2>
+            <p class="desc">Only completed, recorded payments are counted. These are demo transactions; no real funds are collected.</p>
+            <p class="revenue-report-updated" id="revenueReportUpdatedAt"></p>
+          </div>
+          <div class="revenue-report-actions">
+            <button type="button" class="action-btn action-secondary" id="refreshRevenueReportBtn">Refresh report</button>
+            <button type="button" class="action-btn action-primary" id="backToRevenueOverviewBtn">Back to overview</button>
+          </div>
+        </header>
+
+        <p class="revenue-report-feedback" id="revenueReportFeedback" role="status" aria-live="polite" hidden></p>
+
+        <div class="revenue-summary-grid">
+          <article class="surface-card revenue-summary-card">
+            <span>Parking revenue</span>
+            <strong id="revenueParkingTotal">৳0.00</strong>
+          </article>
+          <article class="surface-card revenue-summary-card">
+            <span>Reserve Subscription(EV)</span>
+            <strong id="revenueLifeTopUpTotal">৳0.00</strong>
+          </article>
+          <article class="surface-card revenue-summary-card revenue-summary-total">
+            <span>Total recorded revenue</span>
+            <strong id="revenueGrandTotal">৳0.00</strong>
+          </article>
+        </div>
+
+        <div class="revenue-chart-grid">
+          <article class="surface-card revenue-chart-card">
+            <div class="section-title-wrap">
+              <span class="kicker">Revenue breakdown</span>
+              <h3>Sources</h3>
+            </div>
+            <div class="revenue-pie-layout">
+              <div id="revenuePieChart" class="revenue-pie-chart"></div>
+              <div id="revenuePieLegend" class="revenue-pie-legend"></div>
+            </div>
+          </article>
+          <article class="surface-card revenue-chart-card">
+            <div class="section-title-wrap">
+              <span class="kicker">Last 12 months</span>
+              <h3>Monthly revenue trend</h3>
+            </div>
+            <div id="revenueMonthlyChart" class="revenue-monthly-chart"></div>
+            <div class="revenue-chart-legend">
+              <span><i class="revenue-legend-parking"></i>Parking</span>
+              <span><i class="revenue-legend-life"></i>Reserve Subscription(EV)</span>
+            </div>
+          </article>
+        </div>
+
+        <section class="surface-card revenue-transactions-card">
+          <div class="section-title-wrap">
+            <span class="kicker">Payment ledger</span>
+            <h3>Revenue transactions</h3>
+            <p class="desc" id="revenueTransactionCount">Loading transactions…</p>
+          </div>
+          <div class="clean-table-scroller">
+            <table class="activity-table revenue-transactions-table">
+              <thead>
+                <tr>
+                  <th>PAID AT</th>
+                  <th>SOURCE</th>
+                  <th>REFERENCE</th>
+                  <th>PAYMENT</th>
+                  <th>TRANSACTION ID</th>
+                  <th>AMOUNT</th>
+                </tr>
+              </thead>
+              <tbody id="revenueTransactionsBody"></tbody>
+            </table>
+          </div>
+        </section>
       </div>
     </section>
 
@@ -1044,6 +1244,48 @@
           </button>
           <p class="facility-edit-feedback" id="adminProfileFeedback" role="status" aria-live="polite"></p>
         </form>
+        <section class="admin-user-management" aria-labelledby="adminUsersHeading">
+          <div class="admin-user-management-heading">
+            <div class="section-title-wrap">
+              <span class="kicker">Driver access</span>
+              <h3 id="adminUsersHeading">Driver accounts</h3>
+              <p class="desc">Review driver details, approve registrations, or deactivate accounts while keeping their history. Permanent deletion removes linked profile, vehicle, booking, parking, and payment data.</p>
+            </div>
+            <div class="admin-user-management-controls">
+              <label class="admin-user-search" for="adminUsersSearch">
+                <span>Search by name or phone</span>
+                <input type="search" id="adminUsersSearch" placeholder="Name or phone number" autocomplete="off">
+              </label>
+              <button type="button" class="action-btn action-secondary" id="refreshAdminUsersBtn">
+                Refresh accounts
+              </button>
+            </div>
+          </div>
+          <p class="facility-edit-feedback" id="adminUsersSummary" aria-live="polite">Loading driver accounts…</p>
+          <p class="facility-edit-feedback" id="adminUsersFeedback" role="status" aria-live="polite"></p>
+          <div class="admin-users-table-wrap">
+            <table class="admin-users-table">
+              <thead>
+                <tr>
+                  <th scope="col">Name</th>
+                  <th scope="col">Email</th>
+                  <th scope="col">Phone</th>
+                  <th scope="col">Driver license</th>
+                  <th scope="col">NID</th>
+                  <th scope="col">Manufacturer</th>
+                  <th scope="col">Vehicle class</th>
+                  <th scope="col">EV booking</th>
+                  <th scope="col">Notes</th>
+                  <th scope="col">Status</th>
+                  <th scope="col">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="adminUsersTableBody">
+                <tr><td colspan="11">Loading driver accounts…</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
         <div class="restricted-admin-controls" id="restrictedAdminControls" hidden>
           <section class="demo-account-settings">
             <div class="section-title-wrap">
@@ -1099,8 +1341,8 @@
         <div class="facility-edit-forms">
           <form id="addDeckForm" class="facility-edit-form">
             <div class="facility-edit-heading">
-              <h3>Add deck level</h3>
-              <p>Create a level and its first zone.</p>
+              <h3>Add deck level and zone</h3>
+              <p>Enter a new level to create it with this zone, or an existing level to add another zone.</p>
             </div>
             <div class="form-grid-2">
               <div class="field-item">
@@ -1113,27 +1355,7 @@
               </div>
             </div>
             <button type="submit" class="action-btn action-primary">
-              <span>Add deck and zone</span>
-            </button>
-          </form>
-
-          <form id="addZoneForm" class="facility-edit-form">
-            <div class="facility-edit-heading">
-              <h3>Add zone</h3>
-              <p>Extend an existing deck with another named zone.</p>
-            </div>
-            <div class="form-grid-2">
-              <div class="field-item">
-                <label for="editZoneDeckLevel">Deck level</label>
-                <select id="editZoneDeckLevel" required></select>
-              </div>
-              <div class="field-item">
-                <label for="newZoneName">Zone name</label>
-                <input type="text" id="newZoneName" maxlength="40" placeholder="e.g. South Wing" required>
-              </div>
-            </div>
-            <button type="submit" class="action-btn action-primary">
-              <span>Add zone</span>
+              <span>Add deck level and zone</span>
             </button>
           </form>
 
@@ -1154,11 +1376,14 @@
               <div class="field-item">
                 <label for="editSlotsType">Bay type</label>
                 <select id="editSlotsType" required>
-                  <option value="Standard">Standard</option>
                   <option value="Sedan">Sedan</option>
                   <option value="SUV">SUV / Crossover</option>
-                  <option value="EV Charge">EV charging</option>
+                  <option value="Sedan/SUV">Sedan/SUV</option>
+                  <option value="EV Sedan">EV Sedan</option>
+                  <option value="EV SUV">EV SUV</option>
+                  <option value="EV Sedan/SUV">EV Sedan/SUV</option>
                   <option value="Motorcycle">Motorcycle</option>
+                  <option value="EV Motorcycle">EV Motorcycle</option>
                 </select>
               </div>
               <div class="field-item">
@@ -1223,7 +1448,7 @@
           </form>
           <p class="sensor-search-count" id="sensorSearchCount" aria-live="polite"></p>
           <div class="sensor-health-list" id="sensorHealthList" aria-live="polite">
-            <p class="history-empty">Loading sensor status...</p>
+            <p class="history-empty">Loading sensor status!</p>
           </div>
         </div>
 
@@ -1243,6 +1468,42 @@
     </section>
 
   </main>
+
+  <dialog class="slot-scan-panel slot-scan-dialog" id="slotScanPanel" aria-labelledby="slotScanTitle">
+    <div class="slot-scan-dialog-content">
+      <button type="button" class="slot-qr-close" id="closeSlotScannerBtn" aria-label="Close bay scanner">×</button>
+      <span class="kicker">Parking bay confirmation</span>
+      <h2 id="slotScanTitle">Confirm your parking bay</h2>
+      <p class="desc" id="slotScanDescription">Reserve an open compatible bay for 5 minutes, then scan its QR code to confirm parking. You can also scan an unreserved bay directly.</p>
+      <p class="slot-scan-target" id="slotScanTarget" hidden></p>
+      <div class="ev-booking-duration" id="evBookingDurationField" hidden>
+        <label for="evBookingDuration">EV arrival window (1–20 minutes)</label>
+        <input type="number" id="evBookingDuration" min="1" max="20" step="1" value="10" inputmode="numeric">
+        <div class="ev-booking-presets" aria-label="Suggested arrival windows">
+          <button type="button" class="action-btn action-secondary action-sm" data-ev-booking-minutes="5">5 min</button>
+          <button type="button" class="action-btn action-secondary action-sm" data-ev-booking-minutes="10">10 min</button>
+          <button type="button" class="action-btn action-secondary action-sm" data-ev-booking-minutes="15">15 min</button>
+          <button type="button" class="action-btn action-secondary action-sm" data-ev-booking-minutes="20">20 min</button>
+        </div>
+      </div>
+      <button type="button" class="action-btn action-primary action-sm" id="reserveSelectedSlotBtn" hidden>
+        Reserve this bay for 5 minutes
+      </button>
+      <div class="slot-camera-frame">
+        <div id="driverSlotReader"></div>
+      </div>
+      <p class="slot-scan-feedback" id="slotScanFeedback" role="status" aria-live="polite">
+        Start the camera and point it at the bay QR code.
+      </p>
+      <div class="slot-scan-actions">
+        <button type="button" class="action-btn action-primary action-sm" id="startSlotScanBtn">Allow camera &amp; scan</button>
+        <button type="button" class="action-btn action-secondary action-sm" id="simulateSelectedSlotBtn" disabled>Simulate selected bay</button>
+        <button type="button" class="action-btn action-secondary action-sm" id="scanSlotPhotoBtn">Take photo / choose QR image</button>
+        <button type="button" class="action-btn action-secondary action-sm" id="stopSlotScanBtn">Stop camera</button>
+        <input type="file" id="slotQrPhotoInput" accept="image/*" capture="environment" hidden>
+      </div>
+    </div>
+  </dialog>
 
   <dialog class="slot-qr-dialog" id="slotQrDialog" aria-labelledby="slotQrTitle">
     <div class="slot-qr-dialog-content">

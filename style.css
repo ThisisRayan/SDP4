@@ -142,6 +142,12 @@ body {
   display: none;
 }
 
+.auth-alert.is-success {
+  background: var(--state-available-soft);
+  border-color: rgba(16, 185, 129, 0.4);
+  color: var(--state-available);
+}
+
 .auth-form.hidden,
 .auth-mode-toggle.hidden {
   display: none;
@@ -630,6 +636,113 @@ body {
   gap: 1rem;
 }
 
+.profile-vehicle-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.ev-early-booking-settings {
+  padding: 1rem;
+  border: 1px solid var(--border-muted);
+  border-radius: 10px;
+  background: var(--surface-ground);
+}
+
+.ev-early-booking-toggle {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  cursor: pointer;
+}
+
+.ev-early-booking-toggle input {
+  margin-top: 0.2rem;
+  accent-color: var(--brand-primary);
+}
+
+.ev-early-booking-toggle span {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.ev-early-booking-toggle small,
+.ev-booking-lives {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+.ev-booking-lives {
+  margin: 0.75rem 0 0 1.5rem;
+}
+
+.ev-booking-life-purchase {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0.8rem 0 0 1.5rem;
+}
+
+.ev-booking-life-purchase[hidden],
+.ev-booking-life-payment-options[hidden] {
+  display: none;
+}
+
+.ev-booking-life-purchase-copy {
+  margin: 0;
+  color: var(--text-medium);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+.ev-booking-life-payment-options {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.ev-booking-life-purchase-feedback {
+  margin: 0.5rem 0 0 1.5rem;
+}
+
+.ev-booking-duration {
+  max-width: 360px;
+  margin: 0 auto 0.9rem;
+}
+
+.ev-booking-duration[hidden] {
+  display: none;
+}
+
+.ev-booking-duration label {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: var(--text-medium);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.ev-booking-duration input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--border-muted);
+  border-radius: 8px;
+  color: var(--text-high);
+  background: var(--surface-ground);
+}
+
+.ev-booking-presets {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+
+.ev-booking-presets .action-btn {
+  width: auto;
+}
+
 .facility-editor-surface {
   display: flex;
   flex-direction: column;
@@ -637,7 +750,139 @@ body {
 }
 
 .admin-profile-surface {
-  max-width: 920px;
+  max-width: 1280px;
+}
+
+.admin-user-management {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-muted);
+}
+
+.admin-user-management-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.admin-user-management-heading .section-title-wrap {
+  margin-bottom: 0;
+}
+
+.admin-user-management-controls {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.admin-user-search {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 240px;
+  color: var(--text-medium);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.admin-user-search input {
+  min-height: 40px;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--border-muted);
+  border-radius: var(--radius-sm);
+  background: var(--surface-ground);
+  color: var(--text-high);
+  font: inherit;
+}
+
+.admin-user-search input:focus {
+  outline: none;
+  border-color: var(--border-focus);
+  box-shadow: 0 0 0 3px var(--brand-primary-soft);
+}
+
+.admin-users-table-wrap {
+  max-width: 100%;
+  max-height: 390px;
+  overflow: auto;
+  border: 1px solid var(--border-muted);
+  border-radius: var(--radius-sm);
+  overscroll-behavior: contain;
+}
+
+.admin-users-table {
+  width: 100%;
+  min-width: 1180px;
+  border-collapse: collapse;
+  color: var(--text-high);
+  font-size: 0.8rem;
+}
+
+.admin-users-table th,
+.admin-users-table td {
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid var(--border-muted);
+  text-align: left;
+  vertical-align: top;
+}
+
+.admin-users-table th {
+  position: sticky;
+  top: 0;
+  background: var(--surface-card);
+  color: var(--text-medium);
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.admin-users-table td:nth-child(9) {
+  max-width: 220px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.admin-user-status {
+  display: inline-flex;
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.admin-user-status.status-pending {
+  background: var(--state-transit-soft);
+  color: var(--state-transit);
+}
+
+.admin-user-status.status-approved {
+  background: var(--state-available-soft);
+  color: var(--state-available);
+}
+
+.admin-user-status.status-deactivated {
+  background: var(--state-parked-soft);
+  color: var(--state-parked);
+}
+
+.admin-user-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.admin-user-action {
+  width: auto;
+  min-height: 32px;
+  padding: 0.35rem 0.65rem;
+  white-space: nowrap;
 }
 
 .restricted-admin-controls {
@@ -719,7 +964,7 @@ body {
 
 .facility-edit-forms {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .facility-edit-form {
@@ -750,7 +995,7 @@ body {
 
 .facility-edit-form .form-grid-2 {
   width: 100%;
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.75rem;
 }
 
@@ -914,7 +1159,7 @@ body {
 /* Rate Schedule Spec */
 .tariff-spec {
   display: grid;
-  grid-template-columns: 1fr auto 1fr auto 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: center;
   background: var(--surface-ground);
   border: 1px solid var(--border-muted);
@@ -945,12 +1190,6 @@ body {
   font-size: 0.72rem;
   font-weight: 400;
   color: var(--text-medium);
-}
-
-.tariff-divider {
-  width: 1px;
-  height: 24px;
-  background: var(--border-muted);
 }
 
 /* Action Buttons */
@@ -1874,6 +2113,247 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
+
+.kpi-card-action {
+  width: 100%;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.kpi-card-action:hover {
+  border-color: var(--brand-primary);
+  transform: translateY(-1px);
+}
+
+.kpi-card-action:focus-visible {
+  outline: 3px solid var(--brand-primary-soft);
+  outline-offset: 2px;
+}
+
+.kpi-action-hint {
+  margin-top: 0.25rem;
+  color: var(--text-muted);
+  font-size: 0.68rem;
+}
+
+.revenue-report {
+  --revenue-parking: #286747;
+  --revenue-life: #d97706;
+}
+
+.revenue-report-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.revenue-report-header .section-title-wrap {
+  margin: 0;
+}
+
+.revenue-report-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.revenue-report-actions .action-btn {
+  width: auto;
+  min-height: 42px;
+}
+
+.revenue-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.revenue-summary-card {
+  display: grid;
+  gap: 0.5rem;
+  padding: 1.2rem;
+}
+
+.revenue-summary-card span {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.revenue-summary-card strong {
+  color: var(--text-high);
+  font-family: var(--font-mono);
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+}
+
+.revenue-summary-total {
+  border-color: var(--brand-primary);
+}
+
+.revenue-chart-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.revenue-chart-card .section-title-wrap {
+  margin-bottom: 1rem;
+}
+
+.revenue-chart-card .section-title-wrap h3,
+.revenue-transactions-card .section-title-wrap h3 {
+  margin: 0;
+  color: var(--text-high);
+}
+
+.revenue-pie-layout {
+  display: grid;
+  grid-template-columns: minmax(150px, 0.9fr) minmax(160px, 1fr);
+  align-items: center;
+  gap: 1rem;
+}
+
+.revenue-pie-chart {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+}
+
+.revenue-pie-chart svg {
+  display: block;
+  width: min(100%, 230px);
+  height: auto;
+}
+
+.revenue-pie-legend {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.revenue-pie-legend-item {
+  display: grid;
+  grid-template-columns: 12px minmax(0, 1fr);
+  gap: 0.55rem;
+  align-items: start;
+  color: var(--text-medium);
+  font-size: 0.78rem;
+}
+
+.revenue-pie-legend-item i,
+.revenue-chart-legend i {
+  width: 10px;
+  height: 10px;
+  margin-top: 0.2rem;
+  border-radius: 2px;
+  background: var(--revenue-parking);
+}
+
+.revenue-pie-legend-item strong {
+  display: block;
+  color: var(--text-high);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+}
+
+.revenue-pie-legend-item small {
+  display: block;
+  margin-top: 0.15rem;
+  color: var(--text-muted);
+}
+
+.revenue-pie-legend-item .revenue-legend-life,
+.revenue-chart-legend .revenue-legend-life {
+  background: var(--revenue-life);
+}
+
+.revenue-monthly-chart {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.revenue-monthly-chart svg {
+  display: block;
+  width: 100%;
+  min-width: 560px;
+  height: auto;
+}
+
+.revenue-chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.65rem;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+}
+
+.revenue-chart-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.revenue-chart-legend i {
+  margin: 0;
+}
+
+.revenue-transactions-card .section-title-wrap {
+  margin-bottom: 1rem;
+}
+
+.revenue-transactions-card .desc {
+  margin: 0.35rem 0 0;
+}
+
+.revenue-transactions-table {
+  min-width: 900px;
+}
+
+.revenue-transactions-table td {
+  overflow-wrap: anywhere;
+}
+
+.revenue-report-feedback[hidden] {
+  display: none;
+}
+
+.revenue-report-feedback:not([hidden]) {
+  margin: 0;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--border-muted);
+  border-radius: var(--radius-sm);
+  color: var(--text-medium);
+  background: var(--surface-card);
+  font-size: 0.82rem;
+}
+
+.revenue-report-updated {
+  margin: 0.35rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+}
+
+.revenue-chart-gridline {
+  stroke: var(--border-muted);
+  stroke-width: 1;
+}
+
+.revenue-chart-axis-label {
+  fill: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 10px;
+}
+
+.revenue-amount-cell {
+  color: var(--text-high);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  white-space: nowrap;
 }
 
 .kpi-meta {
@@ -2955,6 +3435,18 @@ body {
     grid-template-columns: minmax(0, 1fr);
   }
 
+  .profile-vehicle-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ev-booking-lives {
+    margin-left: 0;
+  }
+
+  .facility-edit-form .form-grid-2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .facility-edit-forms {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -3050,11 +3542,6 @@ body {
   .tariff-spec {
     grid-template-columns: 1fr;
     gap: 0.7rem;
-  }
-
-  .tariff-divider {
-    width: 100%;
-    height: 1px;
   }
 
   .status-legend {
@@ -3326,6 +3813,8 @@ body {
 
 .physical-stub {
   --surface-ground: #20382b;
+  --surface-card: #1c3025;
+  --surface-interactive: #2b4938;
   --border-muted: #3d5948;
   --border-hairline: rgba(255, 255, 255, 0.13);
   --brand-primary: #9bd5aa;
@@ -3345,6 +3834,252 @@ body {
 .physical-stub .stub-meter-box {
   background: var(--surface-ground);
   border-color: var(--border-muted);
+}
+
+.stub-badge.status-payment-pending {
+  color: #fbbf24;
+  background: rgba(245, 158, 11, 0.14);
+  border-color: rgba(245, 158, 11, 0.36);
+}
+
+.ticket-payment-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--border-muted);
+  border-radius: var(--radius-md);
+  background: var(--surface-ground);
+  color: var(--text-high);
+}
+
+.ticket-payment-panel[hidden],
+.cash-payment-confirmation[hidden],
+.online-payment-options[hidden],
+.payment-method-choices[hidden],
+.payment-receipt[hidden] {
+  display: none;
+}
+
+.ticket-payment-heading h3 {
+  margin-top: 0.15rem;
+  font-size: 1.05rem;
+}
+
+.ticket-payment-heading p,
+.cash-payment-confirmation p {
+  color: var(--text-medium);
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+.ticket-payment-heading .kicker {
+  margin-bottom: 0;
+}
+
+.payment-amount-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--border-muted);
+  border-radius: var(--radius-sm);
+  background: var(--surface-card);
+  color: var(--text-medium);
+  font-size: 0.85rem;
+}
+
+.payment-amount-row strong {
+  color: var(--text-high);
+  font-family: var(--font-mono);
+  font-size: 1.15rem;
+}
+
+.payment-demo-notice {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  line-height: 1.45;
+}
+
+.payment-method-choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.payment-method-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+  padding: 0.75rem;
+  border: 1px solid var(--border-muted);
+  border-radius: var(--radius-sm);
+  background: var(--surface-card);
+  color: var(--text-high);
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+}
+
+.payment-method-btn:hover,
+.payment-provider-btn:hover {
+  border-color: var(--brand-primary);
+  background: var(--surface-interactive);
+}
+
+.payment-method-btn:active,
+.payment-provider-btn:active {
+  transform: translateY(1px);
+}
+
+.payment-method-btn > span:last-child {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 0.12rem;
+}
+
+.payment-method-btn strong {
+  font-size: 0.86rem;
+}
+
+.payment-method-btn small {
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  line-height: 1.35;
+}
+
+.payment-method-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--brand-primary-soft);
+  color: var(--brand-primary);
+  font-weight: 700;
+}
+
+.cash-payment-confirmation,
+.online-payment-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.payment-provider-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.payment-provider-group h4 {
+  color: var(--text-medium);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.payment-provider-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+
+.payment-provider-btn {
+  min-width: 0;
+  min-height: 42px;
+  padding: 0.5rem 0.35rem;
+  border: 1px solid var(--border-muted);
+  border-radius: var(--radius-sm);
+  background: var(--surface-card);
+  color: var(--text-high);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+}
+
+.payment-provider-btn[data-payment-provider="MASTERCARD"] {
+  font-size: 0.68rem;
+  letter-spacing: -0.03em;
+}
+
+.payment-provider-btn:disabled,
+.payment-method-btn:disabled,
+.ticket-payment-panel .action-btn:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.payment-back-btn {
+  align-self: flex-start;
+  padding: 0.2rem 0;
+  border: 0;
+  background: transparent;
+  color: var(--brand-primary);
+  font: inherit;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.payment-feedback {
+  min-height: 1.2em;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+
+.payment-feedback.is-success {
+  color: var(--state-available);
+}
+
+.payment-feedback.is-error {
+  color: var(--state-parked);
+}
+
+.payment-feedback.is-processing::before {
+  display: inline-block;
+  width: 0.7rem;
+  height: 0.7rem;
+  margin-right: 0.45rem;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  vertical-align: -0.08rem;
+  content: '';
+  animation: payment-spin 0.7s linear infinite;
+}
+
+.payment-receipt {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0.75rem;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  border-radius: var(--radius-sm);
+  background: var(--state-available-soft);
+}
+
+.payment-receipt strong {
+  color: var(--state-available);
+  font-size: 0.84rem;
+}
+
+.payment-receipt span {
+  color: var(--text-medium);
+  font-size: 0.72rem;
+  overflow-wrap: anywhere;
+}
+
+@keyframes payment-spin {
+  to { transform: rotate(360deg); }
 }
 
 .empty-icon-stencil {
@@ -3601,6 +4336,12 @@ body {
   border: 1px solid rgba(245, 158, 11, 0.3);
 }
 
+.history-status-payment_pending {
+  background: var(--state-transit-soft);
+  color: var(--state-transit);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
 .history-status-parked {
   background: var(--state-parked-soft);
   color: var(--state-parked);
@@ -3613,10 +4354,10 @@ body {
   border: 1px solid rgba(16, 185, 129, 0.3);
 }
 
-/* 5-Column Clean Summary Grid */
+/* History visit and payment summary */
 .history-details {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 1rem;
   margin: 0;
 }
@@ -4217,6 +4958,11 @@ body {
   color: #ffd58a;
 }
 
+:root[data-theme="dark"] .history-status-payment_pending {
+  background: #49371c;
+  color: #ffd58a;
+}
+
 :root[data-theme="dark"] .history-status-parked {
   background: #482829;
   color: #ffc2bf;
@@ -4343,8 +5089,8 @@ body {
 }
 
 .slot-camera-frame {
-  width: min(100%, 420px);
-  min-height: 220px;
+  width: min(100%, 520px);
+  min-height: 300px;
   margin: 0 auto;
   overflow: hidden;
   border: 1px solid var(--border-muted);
@@ -4354,10 +5100,13 @@ body {
 
 .slot-camera-frame #driverSlotReader {
   width: 100%;
-  min-height: 220px;
+  min-height: 300px;
 }
 
 .slot-camera-frame video {
+  display: block;
+  width: 100%;
+  min-height: 300px;
   object-fit: cover;
 }
 
@@ -4440,15 +5189,23 @@ body {
 }
 
 .slot-qr-dialog {
+  position: fixed;
+  inset: 0;
   width: min(92vw, 430px);
   max-width: 430px;
+  max-height: min(92dvh, 700px);
+  margin: auto;
   padding: 0;
-  overflow: visible;
+  overflow: auto;
   color: var(--text-high);
   border: 1px solid var(--border-muted);
   border-radius: 16px;
   background: var(--surface-card);
   box-shadow: var(--shadow-elevation);
+}
+
+.slot-qr-dialog[open] {
+  display: block;
 }
 
 .slot-qr-dialog::backdrop {
@@ -4489,7 +5246,7 @@ body {
 .slot-qr-code-backing {
   display: inline-flex;
   margin: 0.75rem auto;
-  padding: 0.75rem;
+  padding: 1rem;
   border-radius: 10px;
   background: #fff;
 }
@@ -4515,6 +5272,91 @@ body {
   display: none;
 }
 
+.slot-scan-dialog {
+  position: fixed;
+  inset: 0;
+  width: min(94vw, 600px);
+  max-width: none;
+  max-height: min(92dvh, 900px);
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  color: var(--text-high);
+  border: 1px solid var(--border-muted);
+  border-radius: 16px;
+  background: var(--surface-card);
+  box-shadow: var(--shadow-elevation);
+}
+
+.slot-scan-dialog::backdrop {
+  background: rgba(8, 12, 10, 0.68);
+  backdrop-filter: blur(3px);
+}
+
+.slot-scan-dialog-content {
+  position: relative;
+  padding: 2rem;
+  text-align: center;
+}
+
+.slot-scan-dialog-content h2 {
+  margin: 0.4rem 0;
+  color: var(--text-high);
+}
+
+.slot-scan-dialog-content > .desc {
+  margin-bottom: 1rem;
+  color: var(--text-muted);
+}
+
+.slot-scan-target {
+  display: inline-flex;
+  margin: 0 0 0.9rem;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid var(--border-muted);
+  border-radius: 999px;
+  color: var(--text-high);
+  background: var(--surface-ground);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.slot-scan-target[hidden] {
+  display: none;
+}
+
+#reserveSelectedSlotBtn {
+  width: 100%;
+  margin: 0 0 0.9rem;
+}
+
+#reserveSelectedSlotBtn[hidden] {
+  display: none;
+}
+
+.slot-scan-dialog .slot-camera-frame {
+  max-height: 42vh;
+}
+
+.slot-scan-dialog .slot-camera-frame #driverSlotReader {
+  min-height: 240px;
+  max-height: 42vh;
+}
+
+.slot-scan-dialog .slot-camera-frame video {
+  min-height: 240px;
+  max-height: 42vh;
+}
+
+.slot-scan-dialog .slot-scan-feedback {
+  text-align: center;
+}
+
+.slot-scan-dialog .slot-scan-actions {
+  justify-content: center;
+}
+
 :root[data-theme="dark"] .slot-scan-entry {
   border-color: var(--border-muted);
   background: var(--surface-ground);
@@ -4529,11 +5371,221 @@ body {
     padding: 1.5rem 1rem;
   }
 
+  .slot-qr-dialog {
+    width: calc(100vw - 24px);
+    max-height: calc(100dvh - 24px);
+    border-radius: 12px;
+  }
+
+  .slot-scan-dialog {
+    width: calc(100vw - 24px);
+    max-height: calc(100dvh - 24px);
+    border-radius: 12px;
+  }
+
+  .slot-scan-dialog-content {
+    padding: 1.5rem 1rem;
+  }
+
   .slot-scan-actions .action-btn {
     flex: 1 1 100%;
   }
 
   .slot-manual-entry {
     flex-direction: column;
+  }
+}
+
+@media (max-width: 760px) {
+  .top-nav,
+  .nav-inner,
+  .viewport-wrapper,
+  .surface-card,
+  .sub-view {
+    min-width: 0;
+  }
+
+  .viewport-wrapper {
+    padding: 0.75rem;
+  }
+
+  .surface-card {
+    padding: 0.9rem;
+  }
+
+  .segmented-control {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    min-width: 0;
+    overflow: visible;
+    gap: 0.35rem;
+  }
+
+  .seg-btn {
+    width: 100%;
+    min-width: 0;
+    padding: 0.55rem 0.4rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    text-align: center;
+    line-height: 1.25;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .seg-btn > span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .header-telemetry,
+  .user-profile-badge,
+  .user-meta {
+    min-width: 0;
+  }
+
+  .header-telemetry {
+    flex-wrap: wrap;
+  }
+
+  .user-meta {
+    flex: 1 1 auto;
+  }
+
+  .user-email {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .section-title-wrap,
+  .history-heading,
+  .history-entry-heading,
+  .history-vehicle-info,
+  .user-map-header,
+  .user-map-status-banner {
+    min-width: 0;
+  }
+
+  .section-title-wrap h2,
+  .facility-edit-heading h3,
+  .desc,
+  .history-ticket-id,
+  .history-details dd,
+  .field-item label,
+  .action-btn {
+    overflow-wrap: anywhere;
+  }
+
+  .section-title-wrap h2 {
+    font-size: 1.2rem;
+    line-height: 1.3;
+  }
+
+  .history-heading,
+  .history-entry-heading,
+  .history-vehicle-info {
+    flex-wrap: wrap;
+  }
+
+  .history-details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .status-legend {
+    align-items: flex-start;
+    gap: 0.55rem 0.75rem;
+  }
+
+  .legend-chip {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .field-item,
+  .field-item input,
+  .field-item select,
+  .field-item textarea {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .clean-table-scroller,
+  .activity-ledger-scroller {
+    max-width: 100%;
+    overscroll-behavior-x: contain;
+  }
+
+  .top-nav.is-admin #viewNav {
+    align-items: stretch;
+  }
+
+  .top-nav.is-admin #viewNav .seg-btn {
+    justify-content: flex-start;
+    text-align: left;
+    flex-wrap: nowrap;
+    min-height: 48px;
+  }
+
+  .top-nav.is-admin #viewNav .seg-btn > span:not(.live-dot-badge):not(.badge-mini) {
+    flex: 1 1 auto;
+  }
+
+  .top-nav.is-admin #viewNav .live-dot-badge,
+  .top-nav.is-admin #viewNav .badge-mini {
+    display: none;
+  }
+
+  .revenue-report-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .revenue-summary-grid,
+  .revenue-chart-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .revenue-pie-layout {
+    grid-template-columns: minmax(140px, 0.8fr) minmax(150px, 1fr);
+  }
+}
+
+@media (max-width: 540px) {
+  .header-telemetry {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .user-profile-badge {
+    width: 100%;
+  }
+
+  .user-email {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  #navControlBtn {
+    grid-column: auto;
+  }
+
+  .revenue-report-actions {
+    width: 100%;
+  }
+
+  .revenue-report-actions .action-btn {
+    flex: 1 1 100%;
+  }
+
+  .revenue-pie-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .revenue-pie-chart svg {
+    max-width: 190px;
   }
 }

@@ -55,36 +55,6 @@
     "adminClosed": false
   },
   {
-    "id": "L2-ZA-01",
-    "status": "FUNCTIONING",
-    "adminClosed": false
-  },
-  {
-    "id": "L2-ZA-02",
-    "status": "FUNCTIONING",
-    "adminClosed": false
-  },
-  {
-    "id": "L2-ZA-03",
-    "status": "FUNCTIONING",
-    "adminClosed": false
-  },
-  {
-    "id": "L2-ZA-04",
-    "status": "FUNCTIONING",
-    "adminClosed": false
-  },
-  {
-    "id": "L2-ZA-05",
-    "status": "FUNCTIONING",
-    "adminClosed": false
-  },
-  {
-    "id": "L2-ZA-06",
-    "status": "FUNCTIONING",
-    "adminClosed": false
-  },
-  {
     "id": "L1-TZA-01",
     "status": "FUNCTIONING",
     "adminClosed": false
@@ -281,6 +251,26 @@
   },
   {
     "id": "L1-TZA-40",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-A-12",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-A-13",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-A-14",
+    "status": "FUNCTIONING",
+    "adminClosed": false
+  },
+  {
+    "id": "L1-A-15",
     "status": "FUNCTIONING",
     "adminClosed": false
   }

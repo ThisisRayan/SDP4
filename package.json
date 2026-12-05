@@ -14,5 +14,9 @@
     "hardware-simulation"
   ],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mysql2": "^3.26.1"
+  }
 }

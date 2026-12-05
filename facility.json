@@ -9,35 +9,35 @@
           "slots": [
             {
               "id": "A-01",
-              "type": "Standard"
+              "type": "Sedan"
             },
             {
               "id": "A-02",
-              "type": "Standard"
+              "type": "Sedan"
             },
             {
               "id": "A-03",
-              "type": "EV Charge"
+              "type": "EV Sedan/SUV"
             },
             {
               "id": "A-04",
-              "type": "Standard"
+              "type": "Sedan"
             },
             {
               "id": "A-05",
-              "type": "Standard"
+              "type": "Sedan"
             },
             {
               "id": "A-06",
-              "type": "EV Charge"
+              "type": "EV Sedan/SUV"
             },
             {
               "id": "A-07",
-              "type": "Standard"
+              "type": "Sedan"
             },
             {
               "id": "A-08",
-              "type": "Standard"
+              "type": "Sedan"
             },
             {
               "id": "L1-A-09",
@@ -50,6 +50,22 @@
             {
               "id": "L1-A-11",
               "type": "SUV"
+            },
+            {
+              "id": "L1-A-12",
+              "type": "Sedan"
+            },
+            {
+              "id": "L1-A-13",
+              "type": "Sedan"
+            },
+            {
+              "id": "L1-A-14",
+              "type": "Sedan"
+            },
+            {
+              "id": "L1-A-15",
+              "type": "Sedan"
             }
           ]
         },
@@ -207,50 +223,15 @@
             },
             {
               "id": "L1-TZA-38",
-              "type": "EV Charge"
+              "type": "EV Sedan/SUV"
             },
             {
               "id": "L1-TZA-39",
-              "type": "EV Charge"
+              "type": "EV Sedan/SUV"
             },
             {
               "id": "L1-TZA-40",
-              "type": "EV Charge"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "level": 2,
-      "zones": [
-        {
-          "name": "Zone A",
-          "code": "ZA",
-          "slots": [
-            {
-              "id": "L2-ZA-01",
-              "type": "SUV"
-            },
-            {
-              "id": "L2-ZA-02",
-              "type": "SUV"
-            },
-            {
-              "id": "L2-ZA-03",
-              "type": "SUV"
-            },
-            {
-              "id": "L2-ZA-04",
-              "type": "SUV"
-            },
-            {
-              "id": "L2-ZA-05",
-              "type": "SUV"
-            },
-            {
-              "id": "L2-ZA-06",
-              "type": "SUV"
+              "type": "EV Sedan/SUV"
             }
           ]
         }

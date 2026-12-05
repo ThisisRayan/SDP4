@@ -1,1802 +1,1802 @@
 [
   {
-    "id": 329,
-    "timestamp": "2026-11-07T16:00:44.717Z",
+    "id": 683,
+    "timestamp": "2026-12-04T11:20:07.929Z",
     "channel": "WARN",
-    "message": "Ticket list sync failed: Failed to fetch"
+    "message": "Unrecognized credential scan: P|2|L2-ZA-06..."
   },
   {
-    "id": 330,
-    "timestamp": "2026-11-07T16:06:45.644Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 331,
-    "timestamp": "2026-11-07T16:07:52.341Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 332,
-    "timestamp": "2026-11-07T16:08:49.272Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 333,
-    "timestamp": "2026-11-07T16:09:25.391Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 334,
-    "timestamp": "2026-11-07T16:10:00.457Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 335,
-    "timestamp": "2026-11-07T16:10:06.520Z",
-    "channel": "DRIVER",
-    "message": "Inspected Bay L1-TZA-21. Status: AVAILABLE (SUV)."
-  },
-  {
-    "id": 336,
-    "timestamp": "2026-11-07T16:11:55.957Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 337,
-    "timestamp": "2026-11-07T16:18:50.665Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: ui-driver-1794068330511@example.test (Role: USER)"
-  },
-  {
-    "id": 338,
-    "timestamp": "2026-11-07T16:18:50.724Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 339,
-    "timestamp": "2026-11-07T16:18:51.058Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 340,
-    "timestamp": "2026-11-07T16:18:51.249Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 341,
-    "timestamp": "2026-11-07T16:18:51.633Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: ui-admin-1794068330511@example.test (Role: ADMIN)"
-  },
-  {
-    "id": 342,
-    "timestamp": "2026-11-07T16:24:27.945Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: jones@gmail.com (Role: USER)"
-  },
-  {
-    "id": 343,
-    "timestamp": "2026-11-07T16:24:40.033Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 344,
-    "timestamp": "2026-11-07T16:25:32.648Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: jones@gmail.com (Role: USER)"
-  },
-  {
-    "id": 345,
-    "timestamp": "2026-11-07T16:25:51.179Z",
-    "channel": "USER_PORTAL",
-    "message": "Driver profile updated: Jones / NY-768"
-  },
-  {
-    "id": 346,
-    "timestamp": "2026-11-07T16:25:58.865Z",
-    "channel": "USER_PORTAL",
-    "message": "Loaded credential: AP-57846 [Plate: NY-768, Class: Sedan]"
-  },
-  {
-    "id": 347,
-    "timestamp": "2026-11-07T16:26:00.538Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 348,
-    "timestamp": "2026-11-07T16:26:19.949Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 349,
-    "timestamp": "2026-11-07T16:26:25.084Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 350,
-    "timestamp": "2026-11-07T16:26:28.417Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 351,
-    "timestamp": "2026-11-07T16:26:37.231Z",
-    "channel": "OPTICAL_CAM",
-    "message": "Webcam online; continuous autofocus unavailable."
-  },
-  {
-    "id": 352,
-    "timestamp": "2026-11-07T16:26:42.354Z",
-    "channel": "GATE_ENTRY",
-    "message": "Validated AP-57846. Allocated Bay A-01. Barrier Arm Raised."
-  },
-  {
-    "id": 353,
-    "timestamp": "2026-11-07T16:26:46.365Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 354,
-    "timestamp": "2026-11-07T16:26:53.872Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 355,
-    "timestamp": "2026-11-07T16:26:56.209Z",
-    "channel": "USER_PORTAL",
-    "message": "Loaded credential: AP-44196 [Plate: NY-2690, Class: EV Sedan]"
-  },
-  {
-    "id": 356,
-    "timestamp": "2026-11-07T16:27:03.844Z",
-    "channel": "GATE_ENTRY",
-    "message": "Validated AP-44196. Allocated Bay A-03. Barrier Arm Raised."
-  },
-  {
-    "id": 357,
-    "timestamp": "2026-11-07T16:27:07.851Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 358,
-    "timestamp": "2026-11-07T16:27:18.462Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 359,
-    "timestamp": "2026-11-07T16:27:29.448Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: jones@gmail.com (Role: USER)"
-  },
-  {
-    "id": 360,
-    "timestamp": "2026-11-07T16:27:33.171Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 361,
-    "timestamp": "2026-11-07T16:27:53.019Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: jones@gmail.com (Role: USER)"
-  },
-  {
-    "id": 362,
-    "timestamp": "2026-11-07T16:27:59.293Z",
-    "channel": "GATE_EXIT",
-    "message": "Discharged AP-57846 [NY-768]. Paid: $1.00. Bay A-01 cleared."
-  },
-  {
-    "id": 363,
-    "timestamp": "2026-11-07T16:28:03.300Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 364,
-    "timestamp": "2026-11-07T16:29:22.249Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 365,
-    "timestamp": "2026-11-07T16:29:41.396Z",
-    "channel": "OPTICAL_CAM",
-    "message": "Webcam online; continuous autofocus unavailable."
-  },
-  {
-    "id": 366,
-    "timestamp": "2026-11-07T16:29:54.941Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 367,
-    "timestamp": "2026-11-07T16:29:56.164Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 368,
-    "timestamp": "2026-11-07T16:29:59.667Z",
-    "channel": "GATE_EXIT",
-    "message": "Discharged AP-44196 [NY-2690]. Paid: $1.00. Bay A-03 cleared."
-  },
-  {
-    "id": 369,
-    "timestamp": "2026-11-07T16:30:03.679Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 370,
-    "timestamp": "2026-11-07T16:30:21.180Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 371,
-    "timestamp": "2026-11-07T16:33:29.668Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 372,
-    "timestamp": "2026-11-07T16:33:35.653Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 373,
-    "timestamp": "2026-11-07T16:33:37.786Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 374,
-    "timestamp": "2026-11-07T16:33:38.977Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 375,
-    "timestamp": "2026-11-07T16:33:39.992Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 376,
-    "timestamp": "2026-11-07T16:35:07.558Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 377,
-    "timestamp": "2026-11-07T16:35:19.561Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: jones@gmail.com (Role: USER)"
-  },
-  {
-    "id": 378,
-    "timestamp": "2026-11-07T16:37:31.804Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 379,
-    "timestamp": "2026-11-07T16:37:32.930Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 380,
-    "timestamp": "2026-11-07T16:37:48.199Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 381,
-    "timestamp": "2026-11-07T16:37:52.855Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 382,
-    "timestamp": "2026-11-07T16:38:02.566Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 383,
-    "timestamp": "2026-11-07T16:38:04.206Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 384,
-    "timestamp": "2026-11-07T16:38:05.004Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 385,
-    "timestamp": "2026-11-07T16:38:14.260Z",
-    "channel": "USER_PORTAL",
-    "message": "Driver profile updated: Alex Morgan / NY-7842-AB"
-  },
-  {
-    "id": 386,
-    "timestamp": "2026-11-07T16:38:16.065Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 387,
-    "timestamp": "2026-11-07T16:38:17.762Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 388,
-    "timestamp": "2026-11-07T16:38:22.864Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 389,
-    "timestamp": "2026-11-07T16:38:36.238Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 390,
-    "timestamp": "2026-11-07T16:38:43.282Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: jones@gmail.com (Role: USER)"
-  },
-  {
-    "id": 391,
-    "timestamp": "2026-11-07T16:38:48.851Z",
-    "channel": "USER_PORTAL",
-    "message": "Driver profile updated: Jones / NY-768"
-  },
-  {
-    "id": 392,
-    "timestamp": "2026-11-07T16:38:50.860Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 393,
-    "timestamp": "2026-11-07T16:38:59.455Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: jones@gmail.com (Role: USER)"
-  },
-  {
-    "id": 394,
-    "timestamp": "2026-11-07T16:39:05.507Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 395,
-    "timestamp": "2026-11-07T16:40:25.761Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 396,
-    "timestamp": "2026-11-07T16:40:50.905Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 397,
-    "timestamp": "2026-11-07T16:40:52.144Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 398,
-    "timestamp": "2026-11-07T16:40:56.126Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 399,
-    "timestamp": "2026-11-07T16:40:57.320Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 400,
-    "timestamp": "2026-11-07T16:41:26.365Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 401,
-    "timestamp": "2026-11-07T16:41:28.009Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 402,
-    "timestamp": "2026-11-07T16:41:52.403Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 403,
-    "timestamp": "2026-11-07T18:54:24.002Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 404,
-    "timestamp": "2026-11-07T18:56:10.996Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 405,
-    "timestamp": "2026-11-07T18:56:39.872Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: parkadmin@gmail.com (Role: ADMIN)"
-  },
-  {
-    "id": 406,
-    "timestamp": "2026-11-07T19:07:50.076Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: parkadmin@gmail.com (Role: ADMIN)"
-  },
-  {
-    "id": 407,
-    "timestamp": "2026-11-07T19:08:09.459Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 408,
-    "timestamp": "2026-11-07T19:08:11.898Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 409,
-    "timestamp": "2026-11-07T19:09:42.528Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 410,
-    "timestamp": "2026-11-07T19:10:17.169Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: parkadmin@gmail.com (Role: ADMIN)"
-  },
-  {
-    "id": 411,
-    "timestamp": "2026-11-07T19:11:33.301Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 412,
-    "timestamp": "2026-11-07T19:15:56.620Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: jones@gmail.com (Role: USER)"
-  },
-  {
-    "id": 413,
-    "timestamp": "2026-11-07T19:16:06.993Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 414,
-    "timestamp": "2026-11-07T19:19:05.634Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: jones@gmail.com (Role: USER)"
-  },
-  {
-    "id": 415,
-    "timestamp": "2026-11-07T19:19:22.079Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 416,
-    "timestamp": "2026-11-07T19:20:13.393Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: jonesnew@gmail.com (Role: USER)"
-  },
-  {
-    "id": 417,
-    "timestamp": "2026-11-07T19:21:21.645Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: jonesnew@gmail.com (Role: USER)"
-  },
-  {
-    "id": 418,
-    "timestamp": "2026-11-07T19:22:46.140Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: jonesnew@gmail.com (Role: USER)"
-  },
-  {
-    "id": 419,
-    "timestamp": "2026-11-07T19:24:16.204Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 420,
-    "timestamp": "2026-11-07T19:24:48.156Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: jonesnew@gmail.com (Role: USER)"
-  },
-  {
-    "id": 421,
-    "timestamp": "2026-11-07T19:25:10.706Z",
-    "channel": "USER_PORTAL",
-    "message": "Driver profile updated: Jonesnew / NY-12345"
-  },
-  {
-    "id": 422,
-    "timestamp": "2026-11-07T19:25:12.898Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 423,
-    "timestamp": "2026-11-07T19:25:25.186Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: jonesnew@gmail.com (Role: USER)"
-  },
-  {
-    "id": 424,
-    "timestamp": "2026-11-07T19:25:28.067Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 425,
-    "timestamp": "2026-11-07T19:26:07.987Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: newjones@gmail.com (Role: USER)"
-  },
-  {
-    "id": 426,
-    "timestamp": "2026-11-07T19:26:17.520Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 427,
-    "timestamp": "2026-11-07T19:27:14.263Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: parkadmin@gmail.com (Role: ADMIN)"
-  },
-  {
-    "id": 428,
-    "timestamp": "2026-11-07T19:27:21.533Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 429,
-    "timestamp": "2026-11-07T19:27:22.790Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 430,
-    "timestamp": "2026-11-07T19:27:38.259Z",
-    "channel": "USER_PORTAL",
-    "message": "Driver profile updated: test / 245"
-  },
-  {
-    "id": 431,
-    "timestamp": "2026-11-07T19:27:43.459Z",
-    "channel": "USER_PORTAL",
-    "message": "Driver profile updated: test / NY-245"
-  },
-  {
-    "id": 432,
-    "timestamp": "2026-11-07T19:30:35.940Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 433,
-    "timestamp": "2026-11-07T19:30:44.432Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 434,
-    "timestamp": "2026-11-07T19:31:26.308Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 435,
-    "timestamp": "2026-11-07T19:31:43.297Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: parkadmin@gmail.com (Role: ADMIN)"
-  },
-  {
-    "id": 436,
-    "timestamp": "2026-11-07T19:31:55.165Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 437,
-    "timestamp": "2026-11-08T10:08:45.226Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: parkadmin@gmail.com (Role: ADMIN)"
-  },
-  {
-    "id": 438,
-    "timestamp": "2026-11-08T10:08:55.109Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 439,
-    "timestamp": "2026-11-08T10:09:38.474Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: parkadmin@gmail.com (Role: ADMIN)"
-  },
-  {
-    "id": 440,
-    "timestamp": "2026-11-08T10:15:15.723Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: parkadmin@gmail.com (Role: ADMIN)"
-  },
-  {
-    "id": 441,
-    "timestamp": "2026-11-08T10:15:38.808Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 442,
-    "timestamp": "2026-11-08T10:16:34.938Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 443,
-    "timestamp": "2026-11-08T10:16:35.725Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 444,
-    "timestamp": "2026-11-08T10:16:37.023Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 445,
-    "timestamp": "2026-11-08T10:16:37.911Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 446,
-    "timestamp": "2026-11-08T10:16:39.090Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 447,
-    "timestamp": "2026-11-08T10:16:42.869Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 448,
-    "timestamp": "2026-11-08T10:16:47.855Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 449,
-    "timestamp": "2026-11-08T10:16:57.987Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 450,
-    "timestamp": "2026-11-08T10:17:05.038Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 451,
-    "timestamp": "2026-11-08T10:17:30.347Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 452,
-    "timestamp": "2026-11-08T10:19:29.052Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 453,
-    "timestamp": "2026-11-08T10:19:30.406Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 454,
-    "timestamp": "2026-11-08T10:19:41.358Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 455,
-    "timestamp": "2026-11-08T10:19:42.857Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 456,
-    "timestamp": "2026-11-08T10:20:20.714Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 457,
-    "timestamp": "2026-11-08T10:22:27.550Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 458,
-    "timestamp": "2026-11-08T10:30:30.731Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 459,
-    "timestamp": "2026-11-08T10:31:16.150Z",
+    "id": 684,
+    "timestamp": "2026-12-04T11:20:08.005Z",
     "channel": "WARN",
-    "message": "Camera feed exception: 'cameraIdOrConfig' object should have exactly 1 key, if passed as an object, found 0 keys"
+    "message": "Unrecognized credential scan: P|2|L2-ZA-06..."
   },
   {
-    "id": 460,
-    "timestamp": "2026-11-08T10:31:25.672Z",
+    "id": 685,
+    "timestamp": "2026-12-04T11:20:08.081Z",
     "channel": "WARN",
-    "message": "Camera feed exception: Cannot transition to a new state, already under transition"
+    "message": "Unrecognized credential scan: P|2|L2-ZA-06..."
   },
   {
-    "id": 461,
-    "timestamp": "2026-11-08T10:31:37.625Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 462,
-    "timestamp": "2026-11-08T10:32:09.880Z",
-    "channel": "OPTICAL_CAM",
-    "message": "Webcam online; continuous autofocus unavailable."
-  },
-  {
-    "id": 463,
-    "timestamp": "2026-11-08T10:32:25.313Z",
-    "channel": "OPTICAL_CAM",
-    "message": "Webcam optical stream suspended."
-  },
-  {
-    "id": 464,
-    "timestamp": "2026-11-08T10:32:28.043Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 465,
-    "timestamp": "2026-11-08T10:49:03.741Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 466,
-    "timestamp": "2026-11-08T10:49:27.865Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 467,
-    "timestamp": "2026-11-08T10:49:30.067Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 468,
-    "timestamp": "2026-11-08T10:49:38.923Z",
-    "channel": "DRIVER",
-    "message": "Inspected Bay L1-TZA-03. Status: AVAILABLE (SUV)."
-  },
-  {
-    "id": 469,
-    "timestamp": "2026-11-08T10:49:53.082Z",
-    "channel": "USER_PORTAL",
-    "message": "Driver profile updated: Demo / NY-7842-AB"
-  },
-  {
-    "id": 470,
-    "timestamp": "2026-11-08T10:51:44.849Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 471,
-    "timestamp": "2026-11-08T10:54:31.641Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 472,
-    "timestamp": "2026-11-08T10:55:39.361Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 473,
-    "timestamp": "2026-11-08T10:55:41.470Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 474,
-    "timestamp": "2026-11-08T10:56:01.969Z",
-    "channel": "USER_PORTAL",
-    "message": "Loaded credential: AP-36373 [Plate: NY-7842-AB, Class: Sedan]"
-  },
-  {
-    "id": 475,
-    "timestamp": "2026-11-08T11:03:17.642Z",
+    "id": 686,
+    "timestamp": "2026-12-04T11:20:08.156Z",
     "channel": "WARN",
-    "message": "Ticket list sync failed: Failed to fetch"
+    "message": "Unrecognized credential scan: P|2|L2-ZA-06..."
   },
   {
-    "id": 476,
-    "timestamp": "2026-11-08T11:03:17.644Z",
+    "id": 687,
+    "timestamp": "2026-12-04T11:20:08.233Z",
     "channel": "WARN",
-    "message": "Ticket list sync failed: Failed to fetch"
+    "message": "Unrecognized credential scan: P|2|L2-ZA-06..."
   },
   {
-    "id": 477,
-    "timestamp": "2026-11-08T11:03:19.668Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 478,
-    "timestamp": "2026-11-08T11:03:41.358Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 479,
-    "timestamp": "2026-11-08T11:03:51.083Z",
-    "channel": "OPTICAL_CAM",
-    "message": "Webcam online; continuous autofocus unavailable."
-  },
-  {
-    "id": 480,
-    "timestamp": "2026-11-08T11:03:52.970Z",
-    "channel": "GATE_ENTRY",
-    "message": "Validated AP-36373. Allocated Bay A-01. Barrier Arm Raised."
-  },
-  {
-    "id": 481,
-    "timestamp": "2026-11-08T11:03:56.986Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 482,
-    "timestamp": "2026-11-08T11:04:01.282Z",
-    "channel": "GATE_EXIT",
-    "message": "Discharged AP-36373 [NY-7842-AB]. Paid: $1.00. Bay A-01 cleared."
-  },
-  {
-    "id": 483,
-    "timestamp": "2026-11-08T11:04:05.297Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 484,
-    "timestamp": "2026-11-08T11:06:03.556Z",
-    "channel": "OPTICAL_CAM",
-    "message": "Webcam optical stream suspended."
-  },
-  {
-    "id": 485,
-    "timestamp": "2026-11-08T11:09:39.963Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 486,
-    "timestamp": "2026-11-08T12:00:33.534Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 487,
-    "timestamp": "2026-11-08T12:01:05.125Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 488,
-    "timestamp": "2026-11-08T12:01:09.030Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 489,
-    "timestamp": "2026-11-08T12:01:18.119Z",
-    "channel": "DRIVER",
-    "message": "Inspected Bay L1-A-09. Status: AVAILABLE (SUV)."
-  },
-  {
-    "id": 490,
-    "timestamp": "2026-11-08T12:09:46.084Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 491,
-    "timestamp": "2026-11-08T12:16:51.272Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 492,
-    "timestamp": "2026-11-08T12:17:10.729Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 493,
-    "timestamp": "2026-11-08T12:17:15.003Z",
-    "channel": "USER_PORTAL",
-    "message": "Loaded credential: AP-95278 [Plate: NY-7842-AB, Class: Sedan]"
-  },
-  {
-    "id": 494,
-    "timestamp": "2026-11-08T12:17:29.909Z",
-    "channel": "OPTICAL_CAM",
-    "message": "Webcam online; continuous autofocus unavailable."
-  },
-  {
-    "id": 495,
-    "timestamp": "2026-11-08T12:18:08.149Z",
-    "channel": "GATE_ENTRY",
-    "message": "Validated AP-95278. Five-minute bay scan grace started. Barrier Arm Raised."
-  },
-  {
-    "id": 496,
-    "timestamp": "2026-11-08T12:18:12.158Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 497,
-    "timestamp": "2026-11-08T12:18:59.202Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 498,
-    "timestamp": "2026-11-08T12:19:11.028Z",
-    "channel": "OPTICAL_CAM",
-    "message": "Webcam optical stream suspended."
-  },
-  {
-    "id": 499,
-    "timestamp": "2026-11-08T12:19:31.949Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 500,
-    "timestamp": "2026-11-08T12:24:26.056Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 501,
-    "timestamp": "2026-11-08T12:24:50.271Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 502,
-    "timestamp": "2026-11-08T12:24:57.887Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 503,
-    "timestamp": "2026-11-08T12:25:01.763Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 504,
-    "timestamp": "2026-11-08T12:26:32.123Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 505,
-    "timestamp": "2026-11-08T12:31:01.983Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 506,
-    "timestamp": "2026-11-08T12:31:05.900Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 507,
-    "timestamp": "2026-11-08T12:31:12.606Z",
+    "id": 688,
+    "timestamp": "2026-12-04T11:20:08.472Z",
     "channel": "WARN",
-    "message": "Ticket list sync failed: Failed to fetch"
+    "message": "Unrecognized credential scan: P|2|L2-ZA-06..."
   },
   {
-    "id": 508,
-    "timestamp": "2026-11-08T12:31:12.608Z",
+    "id": 689,
+    "timestamp": "2026-12-04T11:20:08.706Z",
     "channel": "WARN",
-    "message": "Ticket list sync failed: Failed to fetch"
+    "message": "Unrecognized credential scan: P|2|L2-ZA-06..."
   },
   {
-    "id": 509,
-    "timestamp": "2026-11-08T12:31:12.599Z",
+    "id": 690,
+    "timestamp": "2026-12-04T11:20:09.100Z",
     "channel": "WARN",
-    "message": "Ticket list sync failed: Failed to fetch"
+    "message": "Unrecognized credential scan: P|2|L2-ZA-06..."
   },
   {
-    "id": 510,
-    "timestamp": "2026-11-08T12:31:12.611Z",
+    "id": 691,
+    "timestamp": "2026-12-04T11:20:09.176Z",
     "channel": "WARN",
-    "message": "Ticket list sync failed: Failed to fetch"
+    "message": "Unrecognized credential scan: P|2|L2-ZA-06..."
   },
   {
-    "id": 511,
-    "timestamp": "2026-11-08T12:31:12.612Z",
+    "id": 692,
+    "timestamp": "2026-12-04T11:20:09.257Z",
     "channel": "WARN",
-    "message": "Ticket list sync failed: Failed to fetch"
+    "message": "Unrecognized credential scan: P|2|L2-ZA-06..."
   },
   {
-    "id": 512,
-    "timestamp": "2026-11-08T12:31:12.613Z",
+    "id": 693,
+    "timestamp": "2026-12-04T11:20:09.503Z",
     "channel": "WARN",
-    "message": "Ticket list sync failed: Failed to fetch"
+    "message": "Unrecognized credential scan: P|2|L2-ZA-06..."
   },
   {
-    "id": 513,
-    "timestamp": "2026-11-08T12:31:23.753Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 514,
-    "timestamp": "2026-11-08T12:35:32.918Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 515,
-    "timestamp": "2026-11-08T12:34:45.722Z",
+    "id": 694,
+    "timestamp": "2026-12-04T11:20:09.580Z",
     "channel": "WARN",
-    "message": "Ticket list sync failed: Failed to fetch"
+    "message": "Unrecognized credential scan: P|2|L2-ZA-06..."
   },
   {
-    "id": 516,
-    "timestamp": "2026-11-08T12:34:45.707Z",
+    "id": 695,
+    "timestamp": "2026-12-04T11:20:09.659Z",
     "channel": "WARN",
-    "message": "Ticket list sync failed: Failed to fetch"
+    "message": "Unrecognized credential scan: P|2|L2-ZA-06..."
   },
   {
-    "id": 517,
-    "timestamp": "2026-11-08T12:35:44.568Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+    "id": 696,
+    "timestamp": "2026-12-04T11:20:09.734Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|2|L2-ZA-06..."
   },
   {
-    "id": 518,
-    "timestamp": "2026-11-08T12:37:09.683Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 519,
-    "timestamp": "2026-11-08T12:40:04.456Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 520,
-    "timestamp": "2026-11-08T12:45:57.818Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 521,
-    "timestamp": "2026-11-08T12:46:04.544Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 522,
-    "timestamp": "2026-11-08T12:46:38.200Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 523,
-    "timestamp": "2026-11-08T12:49:33.127Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 524,
-    "timestamp": "2026-11-08T12:49:43.091Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 525,
-    "timestamp": "2026-11-08T12:50:04.756Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 526,
-    "timestamp": "2026-11-08T12:50:25.799Z",
-    "channel": "DRIVER",
-    "message": "Ticket AP-95278 confirmed parking at Bay A-02."
-  },
-  {
-    "id": 527,
-    "timestamp": "2026-11-08T12:50:43.740Z",
-    "channel": "OPTICAL_CAM",
-    "message": "Webcam online; continuous autofocus unavailable."
-  },
-  {
-    "id": 528,
-    "timestamp": "2026-11-08T12:51:00.367Z",
-    "channel": "GATE_EXIT",
-    "message": "Discharged AP-95278 [NY-7842-AB]. Paid: $1.00. Bay A-02 cleared."
-  },
-  {
-    "id": 529,
-    "timestamp": "2026-11-08T12:51:04.373Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 530,
-    "timestamp": "2026-11-08T12:51:06.237Z",
-    "channel": "OPTICAL_CAM",
-    "message": "Webcam optical stream suspended."
-  },
-  {
-    "id": 531,
-    "timestamp": "2026-11-08T12:51:07.283Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 532,
-    "timestamp": "2026-11-08T15:58:49.563Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 533,
-    "timestamp": "2026-11-08T15:59:15.024Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 534,
-    "timestamp": "2026-11-08T15:59:26.858Z",
-    "channel": "OPTICAL_CAM",
-    "message": "Webcam online; continuous autofocus unavailable."
-  },
-  {
-    "id": 535,
-    "timestamp": "2026-11-08T15:59:51.765Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 536,
-    "timestamp": "2026-11-08T15:59:55.054Z",
-    "channel": "USER_PORTAL",
-    "message": "Loaded credential: AP-38910 [Plate: NY-7842-AB, Class: Sedan]"
-  },
-  {
-    "id": 537,
-    "timestamp": "2026-11-08T16:00:03.074Z",
-    "channel": "GATE_ENTRY",
-    "message": "Validated AP-38910. Five-minute bay scan grace started. Barrier Arm Raised."
-  },
-  {
-    "id": 538,
-    "timestamp": "2026-11-08T16:00:07.081Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 539,
-    "timestamp": "2026-11-08T16:02:06.129Z",
-    "channel": "DRIVER",
-    "message": "Ticket AP-38910 confirmed parking at Bay A-01."
-  },
-  {
-    "id": 540,
-    "timestamp": "2026-11-08T16:02:28.303Z",
-    "channel": "GATE_EXIT",
-    "message": "Discharged AP-38910 [NY-7842-AB]. Paid: $1.00. Bay A-01 cleared."
-  },
-  {
-    "id": 541,
-    "timestamp": "2026-11-08T16:02:32.304Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 542,
-    "timestamp": "2026-11-08T16:02:35.586Z",
-    "channel": "USER_PORTAL",
-    "message": "Loaded credential: AP-34032 [Plate: NY-7842-AB, Class: Sedan]"
-  },
-  {
-    "id": 543,
-    "timestamp": "2026-11-08T16:02:42.029Z",
-    "channel": "GATE_ENTRY",
-    "message": "Validated AP-34032. Five-minute bay scan grace started. Barrier Arm Raised."
-  },
-  {
-    "id": 544,
-    "timestamp": "2026-11-08T16:02:46.037Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 545,
-    "timestamp": "2026-11-08T16:04:51.288Z",
-    "channel": "DRIVER",
-    "message": "Ticket AP-34032 confirmed parking at Bay A-08."
-  },
-  {
-    "id": 546,
-    "timestamp": "2026-11-08T16:05:06.228Z",
-    "channel": "GATE_EXIT",
-    "message": "Discharged AP-34032 [NY-7842-AB]. Paid: $1.00. Bay A-08 cleared."
-  },
-  {
-    "id": 547,
-    "timestamp": "2026-11-08T16:05:10.232Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 548,
-    "timestamp": "2026-11-08T16:09:08.271Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 549,
-    "timestamp": "2026-11-08T16:09:13.813Z",
-    "channel": "OPTICAL_CAM",
-    "message": "Webcam online; continuous autofocus unavailable."
-  },
-  {
-    "id": 550,
-    "timestamp": "2026-11-08T16:09:18.841Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 551,
-    "timestamp": "2026-11-08T16:09:24.154Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 552,
-    "timestamp": "2026-11-08T16:09:25.997Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 553,
-    "timestamp": "2026-11-08T16:09:34.107Z",
-    "channel": "USER_PORTAL",
-    "message": "Loaded credential: AP-22576 [Plate: NY-7842-AB, Class: Sedan]"
-  },
-  {
-    "id": 554,
-    "timestamp": "2026-11-08T16:09:38.703Z",
-    "channel": "GATE_ENTRY",
-    "message": "Validated AP-22576. Five-minute bay scan grace started. Barrier Arm Raised."
-  },
-  {
-    "id": 555,
-    "timestamp": "2026-11-08T16:09:42.709Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 556,
-    "timestamp": "2026-11-08T16:11:07.862Z",
-    "channel": "DRIVER",
-    "message": "Ticket AP-22576 confirmed parking at Bay A-02."
-  },
-  {
-    "id": 557,
-    "timestamp": "2026-11-08T16:11:16.786Z",
-    "channel": "GATE_EXIT",
-    "message": "Discharged AP-22576 [NY-7842-AB]. Paid: $1.00. Bay A-02 cleared."
-  },
-  {
-    "id": 558,
-    "timestamp": "2026-11-08T16:11:20.807Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 559,
-    "timestamp": "2026-11-08T16:11:34.788Z",
-    "channel": "USER_PORTAL",
-    "message": "Loaded credential: AP-19824 [Plate: NY-7842-AB, Class: SUV]"
-  },
-  {
-    "id": 560,
-    "timestamp": "2026-11-08T16:11:39.270Z",
-    "channel": "GATE_ENTRY",
-    "message": "Validated AP-19824. Five-minute bay scan grace started. Barrier Arm Raised."
-  },
-  {
-    "id": 561,
-    "timestamp": "2026-11-08T16:11:43.275Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 562,
-    "timestamp": "2026-11-08T16:12:20.998Z",
-    "channel": "DRIVER",
-    "message": "Ticket AP-19824 confirmed parking at Bay L1-TZA-21."
-  },
-  {
-    "id": 563,
-    "timestamp": "2026-11-08T16:12:36.957Z",
-    "channel": "GATE_EXIT",
-    "message": "Discharged AP-19824 [NY-7842-AB]. Paid: $1.00. Bay L1-TZA-21 cleared."
-  },
-  {
-    "id": 564,
-    "timestamp": "2026-11-08T16:12:40.961Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 565,
-    "timestamp": "2026-11-08T16:17:14.003Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 566,
-    "timestamp": "2026-11-08T16:17:21.404Z",
-    "channel": "OPTICAL_CAM",
-    "message": "Webcam online; continuous autofocus unavailable."
-  },
-  {
-    "id": 567,
-    "timestamp": "2026-11-08T16:17:31.504Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 568,
-    "timestamp": "2026-11-08T16:17:34.953Z",
-    "channel": "USER_PORTAL",
-    "message": "Loaded credential: AP-61845 [Plate: NY-7842-AB, Class: Sedan]"
-  },
-  {
-    "id": 569,
-    "timestamp": "2026-11-08T16:17:39.565Z",
-    "channel": "GATE_ENTRY",
-    "message": "Validated AP-61845. Five-minute bay scan grace started. Barrier Arm Raised."
-  },
-  {
-    "id": 570,
-    "timestamp": "2026-11-08T16:17:43.568Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 571,
-    "timestamp": "2026-11-08T16:18:26.811Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 572,
-    "timestamp": "2026-11-08T16:18:35.286Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 573,
-    "timestamp": "2026-11-08T16:18:54.564Z",
-    "channel": "OPTICAL_CAM",
-    "message": "Webcam online; continuous autofocus unavailable."
-  },
-  {
-    "id": 574,
-    "timestamp": "2026-11-08T16:19:18.136Z",
-    "channel": "DRIVER",
-    "message": "Ticket AP-61845 confirmed parking at Bay L1-TZA-15."
-  },
-  {
-    "id": 575,
-    "timestamp": "2026-11-08T16:19:58.761Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 576,
-    "timestamp": "2026-11-08T16:20:06.027Z",
-    "channel": "OPTICAL_CAM",
-    "message": "Webcam online; continuous autofocus unavailable."
-  },
-  {
-    "id": 577,
-    "timestamp": "2026-11-08T16:20:09.111Z",
-    "channel": "GATE_EXIT",
-    "message": "Discharged AP-61845 [NY-7842-AB]. Paid: $1.00. Bay L1-TZA-15 cleared."
-  },
-  {
-    "id": 578,
-    "timestamp": "2026-11-08T16:20:13.114Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 579,
-    "timestamp": "2026-11-08T16:21:07.920Z",
-    "channel": "USER_PORTAL",
-    "message": "Loaded credential: AP-17484 [Plate: NY-7842-AB, Class: SUV]"
-  },
-  {
-    "id": 580,
-    "timestamp": "2026-11-08T16:21:12.443Z",
-    "channel": "GATE_ENTRY",
-    "message": "Validated AP-17484. Five-minute bay scan grace started. Barrier Arm Raised."
-  },
-  {
-    "id": 581,
-    "timestamp": "2026-11-08T16:21:16.448Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 582,
-    "timestamp": "2026-11-08T16:21:52.743Z",
-    "channel": "DRIVER",
-    "message": "Ticket AP-17484 confirmed parking at Bay A-07."
-  },
-  {
-    "id": 583,
-    "timestamp": "2026-11-08T16:22:04.787Z",
-    "channel": "GATE_EXIT",
-    "message": "Discharged AP-17484 [NY-7842-AB]. Paid: $1.00. Bay A-07 cleared."
-  },
-  {
-    "id": 584,
-    "timestamp": "2026-11-08T16:22:08.797Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 585,
-    "timestamp": "2026-11-08T16:22:22.009Z",
-    "channel": "USER_PORTAL",
-    "message": "Loaded credential: AP-64688 [Plate: NY-7842-AB, Class: EV Sedan]"
-  },
-  {
-    "id": 586,
-    "timestamp": "2026-11-08T16:22:26.034Z",
-    "channel": "GATE_ENTRY",
-    "message": "Validated AP-64688. Five-minute bay scan grace started. Barrier Arm Raised."
-  },
-  {
-    "id": 587,
-    "timestamp": "2026-11-08T16:22:30.035Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 588,
-    "timestamp": "2026-11-08T16:22:29.401Z",
-    "channel": "DRIVER",
-    "message": "Ticket AP-64688 confirmed parking at Bay A-07."
-  },
-  {
-    "id": 589,
-    "timestamp": "2026-11-08T16:23:10.326Z",
-    "channel": "GATE_EXIT",
-    "message": "Discharged AP-64688 [NY-7842-AB]. Paid: $1.00. Bay A-07 cleared."
-  },
-  {
-    "id": 590,
-    "timestamp": "2026-11-08T16:23:14.338Z",
-    "channel": "SERVO",
-    "message": "Barrier arm lowered to 0°. Ground loop clear."
-  },
-  {
-    "id": 591,
-    "timestamp": "2026-11-08T16:26:16.721Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 592,
-    "timestamp": "2026-11-08T16:27:28.813Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 593,
-    "timestamp": "2026-11-08T16:27:40.803Z",
-    "channel": "DRIVER",
-    "message": "Inspected Bay L1-TZA-08. Status: AVAILABLE (SUV)."
-  },
-  {
-    "id": 594,
-    "timestamp": "2026-11-08T16:27:52.233Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 595,
-    "timestamp": "2026-11-08T16:27:53.589Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 596,
-    "timestamp": "2026-11-08T16:28:03.173Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 597,
-    "timestamp": "2026-11-08T16:28:04.530Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 598,
-    "timestamp": "2026-11-08T16:28:56.864Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 599,
-    "timestamp": "2026-11-08T16:29:45.566Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 600,
-    "timestamp": "2026-11-08T16:29:48.361Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 601,
-    "timestamp": "2026-11-08T16:29:49.313Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 602,
-    "timestamp": "2026-11-08T16:30:13.468Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 603,
-    "timestamp": "2026-11-08T16:30:15.689Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 604,
-    "timestamp": "2026-11-08T16:31:44.306Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 605,
-    "timestamp": "2026-11-08T16:33:13.945Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 606,
-    "timestamp": "2026-11-08T16:33:48.943Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 607,
-    "timestamp": "2026-11-08T16:33:50.889Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
-  },
-  {
-    "id": 608,
-    "timestamp": "2026-11-08T16:34:05.990Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 609,
-    "timestamp": "2026-11-08T16:34:08.730Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 610,
-    "timestamp": "2026-11-08T16:35:25.918Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 611,
-    "timestamp": "2026-11-08T16:35:31.577Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 612,
-    "timestamp": "2026-11-08T16:37:17.520Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 613,
-    "timestamp": "2026-11-08T16:37:21.137Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
-  },
-  {
-    "id": 614,
-    "timestamp": "2026-11-08T16:37:22.341Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 615,
-    "timestamp": "2026-11-08T16:37:35.508Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: parkadmin@gmail.com (Role: ADMIN)"
-  },
-  {
-    "id": 616,
-    "timestamp": "2026-11-08T16:38:02.320Z",
-    "channel": "SYSTEM",
-    "message": "User signed out. Terminal locked."
-  },
-  {
-    "id": 617,
-    "timestamp": "2026-11-08T16:38:10.436Z",
-    "channel": "SYSTEM",
-    "message": "Session authenticated: jones@gmail.com (Role: USER)"
-  },
-  {
-    "id": 618,
-    "timestamp": "2026-11-08T16:38:16.149Z",
-    "channel": "DRIVER",
-    "message": "Inspected Bay L1-TZA-03. Status: AVAILABLE (SUV)."
-  },
-  {
-    "id": 619,
-    "timestamp": "2026-11-08T16:38:20.482Z",
-    "channel": "DRIVER",
-    "message": "Inspected Bay A-05. Status: AVAILABLE (Standard)."
-  },
-  {
-    "id": 620,
-    "timestamp": "2026-11-08T16:38:23.847Z",
+    "id": 697,
+    "timestamp": "2026-12-04T11:20:36.603Z",
     "channel": "DRIVER",
     "message": "Inspected Bay A-06. Status: AVAILABLE (EV Charge)."
   },
   {
-    "id": 621,
-    "timestamp": "2026-11-08T16:38:25.904Z",
+    "id": 698,
+    "timestamp": "2026-12-04T11:21:51.467Z",
     "channel": "DRIVER",
-    "message": "Inspected Bay A-05. Status: AVAILABLE (Standard)."
+    "message": "Inspected Bay A-06. Status: AVAILABLE (EV Charge)."
   },
   {
-    "id": 622,
-    "timestamp": "2026-11-08T16:38:36.472Z",
+    "id": 699,
+    "timestamp": "2026-12-04T11:22:44.935Z",
+    "channel": "DRIVER",
+    "message": "Inspected Bay A-03. Status: AVAILABLE (EV Charge)."
+  },
+  {
+    "id": 700,
+    "timestamp": "2026-12-04T11:23:59.281Z",
     "channel": "SYSTEM",
     "message": "User signed out. Terminal locked."
   },
   {
-    "id": 623,
-    "timestamp": "2026-11-08T16:38:37.927Z",
+    "id": 701,
+    "timestamp": "2026-12-04T11:25:17.142Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 702,
+    "timestamp": "2026-12-04T11:25:29.115Z",
+    "channel": "OPTICAL_CAM",
+    "message": "Webcam online; continuous autofocus unavailable."
+  },
+  {
+    "id": 703,
+    "timestamp": "2026-12-04T11:25:34.232Z",
     "channel": "SYSTEM",
     "message": "Session authenticated: driver@parking-system.test (Role: USER)"
   },
   {
-    "id": 624,
-    "timestamp": "2026-11-08T16:38:39.704Z",
+    "id": 704,
+    "timestamp": "2026-12-04T11:26:01.260Z",
+    "channel": "GATE_EXIT",
+    "message": "Discharged AP-81825 [NY-2690]. Paid: $1.00. Bay null cleared."
+  },
+  {
+    "id": 705,
+    "timestamp": "2026-12-04T11:26:05.275Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 706,
+    "timestamp": "2026-12-04T11:26:39.213Z",
+    "channel": "USER_PORTAL",
+    "message": "Loaded credential: AP-29658 [Plate: NY-2690, Class: EV Sedan]"
+  },
+  {
+    "id": 707,
+    "timestamp": "2026-12-04T11:26:54.178Z",
+    "channel": "GATE_ENTRY",
+    "message": "Validated AP-29658. Five-minute bay scan grace started. Barrier Arm Raised."
+  },
+  {
+    "id": 708,
+    "timestamp": "2026-12-04T11:26:58.182Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 709,
+    "timestamp": "2026-12-04T11:27:03.545Z",
+    "channel": "DRIVER",
+    "message": "Inspected Bay A-03. Status: AVAILABLE (EV Charge)."
+  },
+  {
+    "id": 710,
+    "timestamp": "2026-12-04T11:27:08.340Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 711,
+    "timestamp": "2026-12-04T11:27:08.419Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 712,
+    "timestamp": "2026-12-04T11:27:08.496Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 713,
+    "timestamp": "2026-12-04T11:27:08.574Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 714,
+    "timestamp": "2026-12-04T11:27:08.648Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 715,
+    "timestamp": "2026-12-04T11:27:08.729Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 716,
+    "timestamp": "2026-12-04T11:27:08.804Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 717,
+    "timestamp": "2026-12-04T11:27:08.882Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 718,
+    "timestamp": "2026-12-04T11:27:08.959Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 719,
+    "timestamp": "2026-12-04T11:27:09.037Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 720,
+    "timestamp": "2026-12-04T11:27:09.114Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 721,
+    "timestamp": "2026-12-04T11:27:09.193Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 722,
+    "timestamp": "2026-12-04T11:27:09.270Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 723,
+    "timestamp": "2026-12-04T11:27:09.349Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 724,
+    "timestamp": "2026-12-04T11:27:09.428Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 725,
+    "timestamp": "2026-12-04T11:27:09.503Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 726,
+    "timestamp": "2026-12-04T11:27:09.581Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 727,
+    "timestamp": "2026-12-04T11:27:09.660Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 728,
+    "timestamp": "2026-12-04T11:27:09.736Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 729,
+    "timestamp": "2026-12-04T11:27:09.815Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 730,
+    "timestamp": "2026-12-04T11:27:09.892Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 731,
+    "timestamp": "2026-12-04T11:27:09.970Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 732,
+    "timestamp": "2026-12-04T11:27:10.048Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 733,
+    "timestamp": "2026-12-04T11:27:12.430Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 734,
+    "timestamp": "2026-12-04T11:27:12.510Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 735,
+    "timestamp": "2026-12-04T11:27:12.601Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 736,
+    "timestamp": "2026-12-04T11:27:12.678Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 737,
+    "timestamp": "2026-12-04T11:27:12.756Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 738,
+    "timestamp": "2026-12-04T11:27:12.834Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 739,
+    "timestamp": "2026-12-04T11:27:12.915Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 740,
+    "timestamp": "2026-12-04T11:27:13.005Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 741,
+    "timestamp": "2026-12-04T11:27:13.083Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 742,
+    "timestamp": "2026-12-04T11:27:13.161Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 743,
+    "timestamp": "2026-12-04T11:27:13.238Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 744,
+    "timestamp": "2026-12-04T11:27:13.316Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 745,
+    "timestamp": "2026-12-04T11:27:13.393Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 746,
+    "timestamp": "2026-12-04T11:27:13.476Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 747,
+    "timestamp": "2026-12-04T11:27:13.565Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 748,
+    "timestamp": "2026-12-04T11:27:13.645Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 749,
+    "timestamp": "2026-12-04T11:27:13.721Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 750,
+    "timestamp": "2026-12-04T11:27:13.798Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 751,
+    "timestamp": "2026-12-04T11:27:13.876Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 752,
+    "timestamp": "2026-12-04T11:27:13.953Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 753,
+    "timestamp": "2026-12-04T11:27:14.033Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 754,
+    "timestamp": "2026-12-04T11:27:14.110Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 755,
+    "timestamp": "2026-12-04T11:27:14.188Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 756,
+    "timestamp": "2026-12-04T11:27:14.265Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 757,
+    "timestamp": "2026-12-04T11:27:14.343Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 758,
+    "timestamp": "2026-12-04T11:27:14.420Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 759,
+    "timestamp": "2026-12-04T11:27:14.498Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 760,
+    "timestamp": "2026-12-04T11:27:14.578Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 761,
+    "timestamp": "2026-12-04T11:27:16.415Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 762,
+    "timestamp": "2026-12-04T11:27:16.494Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 763,
+    "timestamp": "2026-12-04T11:27:16.585Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 764,
+    "timestamp": "2026-12-04T11:27:16.660Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 765,
+    "timestamp": "2026-12-04T11:27:16.739Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 766,
+    "timestamp": "2026-12-04T11:27:16.832Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 767,
+    "timestamp": "2026-12-04T11:27:16.922Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 768,
+    "timestamp": "2026-12-04T11:27:17.016Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 769,
+    "timestamp": "2026-12-04T11:27:24.131Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 770,
+    "timestamp": "2026-12-04T11:27:24.224Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 771,
+    "timestamp": "2026-12-04T11:27:24.318Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 772,
+    "timestamp": "2026-12-04T11:27:24.407Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 773,
+    "timestamp": "2026-12-04T11:27:24.501Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 774,
+    "timestamp": "2026-12-04T11:27:24.579Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 775,
+    "timestamp": "2026-12-04T11:27:24.660Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 776,
+    "timestamp": "2026-12-04T11:27:24.739Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 777,
+    "timestamp": "2026-12-04T11:27:24.815Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 778,
+    "timestamp": "2026-12-04T11:27:24.891Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 779,
+    "timestamp": "2026-12-04T11:27:24.967Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 780,
+    "timestamp": "2026-12-04T11:27:25.043Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 781,
+    "timestamp": "2026-12-04T11:27:25.123Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 782,
+    "timestamp": "2026-12-04T11:27:25.203Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 783,
+    "timestamp": "2026-12-04T11:27:25.281Z",
+    "channel": "WARN",
+    "message": "Unrecognized credential scan: P|1|A-03..."
+  },
+  {
+    "id": 784,
+    "timestamp": "2026-12-04T11:28:01.178Z",
+    "channel": "GATE_EXIT",
+    "message": "Discharged AP-29658 [NY-2690]. Paid: $0.00. Bay null cleared."
+  },
+  {
+    "id": 785,
+    "timestamp": "2026-12-04T11:28:05.187Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 786,
+    "timestamp": "2026-12-04T11:28:19.533Z",
+    "channel": "DRIVER",
+    "message": "Inspected Bay A-02. Status: AVAILABLE (Standard)."
+  },
+  {
+    "id": 787,
+    "timestamp": "2026-12-04T11:28:35.240Z",
+    "channel": "DRIVER",
+    "message": "Inspected Bay A-02. Status: AVAILABLE (Standard)."
+  },
+  {
+    "id": 788,
+    "timestamp": "2026-12-04T11:32:33.695Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 789,
+    "timestamp": "2026-12-04T11:32:37.589Z",
     "channel": "SYSTEM",
     "message": "User signed out. Terminal locked."
   },
   {
-    "id": 625,
-    "timestamp": "2026-11-08T16:38:40.353Z",
+    "id": 790,
+    "timestamp": "2026-12-04T11:32:38.646Z",
     "channel": "SYSTEM",
     "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
   },
   {
-    "id": 626,
-    "timestamp": "2026-11-08T16:39:25.310Z",
+    "id": 791,
+    "timestamp": "2026-12-04T11:32:44.668Z",
+    "channel": "OPTICAL_CAM",
+    "message": "Webcam online; continuous autofocus unavailable."
+  },
+  {
+    "id": 792,
+    "timestamp": "2026-12-04T11:31:07.720Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 793,
+    "timestamp": "2026-12-04T11:31:07.726Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 794,
+    "timestamp": "2026-12-04T11:32:54.469Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 795,
+    "timestamp": "2026-12-04T11:32:58.224Z",
+    "channel": "USER_PORTAL",
+    "message": "Loaded credential: AP-84149 [Plate: NY-2690, Class: EV Sedan]"
+  },
+  {
+    "id": 796,
+    "timestamp": "2026-12-04T11:33:11.537Z",
+    "channel": "GATE_ENTRY",
+    "message": "Validated AP-84149. Five-minute bay scan grace started. Barrier Arm Raised."
+  },
+  {
+    "id": 797,
+    "timestamp": "2026-12-04T11:33:15.549Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 798,
+    "timestamp": "2026-12-04T11:33:28.686Z",
+    "channel": "DRIVER",
+    "message": "Inspected Bay A-03. Status: AVAILABLE (EV Charge)."
+  },
+  {
+    "id": 799,
+    "timestamp": "2026-12-04T11:33:49.513Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 800,
+    "timestamp": "2026-12-04T11:33:55.776Z",
+    "channel": "DRIVER",
+    "message": "Inspected Bay A-02. Status: AVAILABLE (Standard)."
+  },
+  {
+    "id": 801,
+    "timestamp": "2026-12-04T11:34:14.190Z",
+    "channel": "DRIVER",
+    "message": "Inspected Bay A-01. Status: AVAILABLE (Standard)."
+  },
+  {
+    "id": 802,
+    "timestamp": "2026-12-04T11:34:27.171Z",
+    "channel": "DRIVER",
+    "message": "Inspected Bay A-01. Status: AVAILABLE (Standard)."
+  },
+  {
+    "id": 803,
+    "timestamp": "2026-12-04T11:36:24.468Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 804,
+    "timestamp": "2026-12-04T11:36:24.474Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 805,
+    "timestamp": "2026-12-04T11:36:27.591Z",
+    "channel": "OPTICAL_CAM",
+    "message": "Webcam optical stream suspended."
+  },
+  {
+    "id": 806,
+    "timestamp": "2026-12-04T11:36:29.199Z",
     "channel": "SYSTEM",
     "message": "User signed out. Terminal locked."
   },
   {
-    "id": 627,
-    "timestamp": "2026-11-08T16:40:00.644Z",
+    "id": 807,
+    "timestamp": "2026-12-04T11:39:21.519Z",
     "channel": "SYSTEM",
     "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
   },
   {
-    "id": 628,
-    "timestamp": "2026-11-08T16:40:11.127Z",
+    "id": 808,
+    "timestamp": "2026-12-04T11:39:25.090Z",
     "channel": "SYSTEM",
     "message": "User signed out. Terminal locked."
+  },
+  {
+    "id": 809,
+    "timestamp": "2026-12-04T11:39:26.051Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 810,
+    "timestamp": "2026-12-04T11:39:28.836Z",
+    "channel": "DRIVER",
+    "message": "Opened bay scanner for Bay A-03. Status: AVAILABLE (EV Charge)."
+  },
+  {
+    "id": 811,
+    "timestamp": "2026-12-04T11:39:33.645Z",
+    "channel": "DRIVER",
+    "message": "Ticket AP-84149 confirmed parking at Bay A-03."
+  },
+  {
+    "id": 812,
+    "timestamp": "2026-12-04T11:39:45.661Z",
+    "channel": "SYSTEM",
+    "message": "User signed out. Terminal locked."
+  },
+  {
+    "id": 813,
+    "timestamp": "2026-12-04T11:39:47.083Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 814,
+    "timestamp": "2026-12-04T11:39:51.721Z",
+    "channel": "GATE_EXIT",
+    "message": "Discharged AP-84149 [NY-2690]. Paid: $1.00. Bay A-03 cleared."
+  },
+  {
+    "id": 815,
+    "timestamp": "2026-12-04T11:39:55.729Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 816,
+    "timestamp": "2026-12-04T11:40:05.465Z",
+    "channel": "SYSTEM",
+    "message": "User signed out. Terminal locked."
+  },
+  {
+    "id": 817,
+    "timestamp": "2026-12-04T11:40:07.769Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 818,
+    "timestamp": "2026-12-04T11:40:22.357Z",
+    "channel": "USER_PORTAL",
+    "message": "Loaded credential: AP-96457 [Plate: NY-7842-AB, Class: EV Sedan]"
+  },
+  {
+    "id": 819,
+    "timestamp": "2026-12-04T11:40:24.262Z",
+    "channel": "SYSTEM",
+    "message": "User signed out. Terminal locked."
+  },
+  {
+    "id": 820,
+    "timestamp": "2026-12-04T11:40:25.919Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 821,
+    "timestamp": "2026-12-04T11:40:28.236Z",
+    "channel": "GATE_ENTRY",
+    "message": "Validated AP-96457. Five-minute bay scan grace started. Barrier Arm Raised."
+  },
+  {
+    "id": 822,
+    "timestamp": "2026-12-04T11:40:32.246Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 823,
+    "timestamp": "2026-12-04T11:40:34.121Z",
+    "channel": "SYSTEM",
+    "message": "User signed out. Terminal locked."
+  },
+  {
+    "id": 824,
+    "timestamp": "2026-12-04T11:40:35.591Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 825,
+    "timestamp": "2026-12-04T11:40:37.116Z",
+    "channel": "DRIVER",
+    "message": "Opened bay scanner for Bay A-02. Status: AVAILABLE (Standard)."
+  },
+  {
+    "id": 826,
+    "timestamp": "2026-12-04T11:40:42.833Z",
+    "channel": "DRIVER",
+    "message": "Opened bay scanner for Bay L1-TZA-09. Status: AVAILABLE (SUV)."
+  },
+  {
+    "id": 827,
+    "timestamp": "2026-12-04T11:40:47.911Z",
+    "channel": "DRIVER",
+    "message": "Opened bay scanner for Bay A-03. Status: AVAILABLE (EV Charge)."
+  },
+  {
+    "id": 828,
+    "timestamp": "2026-12-04T11:40:48.800Z",
+    "channel": "DRIVER",
+    "message": "Ticket AP-96457 confirmed parking at Bay A-03."
+  },
+  {
+    "id": 829,
+    "timestamp": "2026-12-04T11:40:52.570Z",
+    "channel": "SYSTEM",
+    "message": "User signed out. Terminal locked."
+  },
+  {
+    "id": 830,
+    "timestamp": "2026-12-04T11:40:53.835Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 831,
+    "timestamp": "2026-12-04T11:41:13.056Z",
+    "channel": "GATE_EXIT",
+    "message": "Discharged AP-96457 [NY-7842-AB]. Paid: $1.00. Bay A-03 cleared."
+  },
+  {
+    "id": 832,
+    "timestamp": "2026-12-04T11:41:17.058Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 833,
+    "timestamp": "2026-12-04T11:41:34.241Z",
+    "channel": "SYSTEM",
+    "message": "User signed out. Terminal locked."
+  },
+  {
+    "id": 834,
+    "timestamp": "2026-12-04T11:41:39.248Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 835,
+    "timestamp": "2026-12-04T11:41:39.249Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 836,
+    "timestamp": "2026-12-04T11:41:42.858Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 837,
+    "timestamp": "2026-12-04T11:41:46.083Z",
+    "channel": "USER_PORTAL",
+    "message": "Loaded credential: AP-31763 [Plate: EV-5520, Class: EV Sedan]"
+  },
+  {
+    "id": 838,
+    "timestamp": "2026-12-04T11:41:48.875Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 839,
+    "timestamp": "2026-12-04T11:41:55.002Z",
+    "channel": "OPTICAL_CAM",
+    "message": "Webcam online; continuous autofocus unavailable."
+  },
+  {
+    "id": 840,
+    "timestamp": "2026-12-04T11:41:59.819Z",
+    "channel": "GATE_ENTRY",
+    "message": "Validated AP-31763. Five-minute bay scan grace started. Barrier Arm Raised."
+  },
+  {
+    "id": 841,
+    "timestamp": "2026-12-04T11:42:03.822Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 842,
+    "timestamp": "2026-12-04T11:42:18.652Z",
+    "channel": "DRIVER",
+    "message": "Opened bay scanner for Bay A-03. Status: AVAILABLE (EV Charge)."
+  },
+  {
+    "id": 843,
+    "timestamp": "2026-12-04T11:42:34.746Z",
+    "channel": "DRIVER",
+    "message": "Opened bay scanner for Bay A-06. Status: AVAILABLE (EV Charge)."
+  },
+  {
+    "id": 844,
+    "timestamp": "2026-12-04T11:43:09.938Z",
+    "channel": "DRIVER",
+    "message": "Ticket AP-31763 confirmed parking at Bay A-06."
+  },
+  {
+    "id": 845,
+    "timestamp": "2026-12-04T11:43:56.237Z",
+    "channel": "GATE_EXIT",
+    "message": "Discharged AP-31763 [EV-5520]. Paid: $1.00. Bay A-06 cleared."
+  },
+  {
+    "id": 846,
+    "timestamp": "2026-12-04T11:44:00.239Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 847,
+    "timestamp": "2026-12-04T11:45:44.887Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 848,
+    "timestamp": "2026-12-04T11:45:57.701Z",
+    "channel": "SYSTEM",
+    "message": "User signed out. Terminal locked."
+  },
+  {
+    "id": 849,
+    "timestamp": "2026-12-04T11:45:59.918Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 850,
+    "timestamp": "2026-12-04T11:46:04.776Z",
+    "channel": "SYSTEM",
+    "message": "User signed out. Terminal locked."
+  },
+  {
+    "id": 851,
+    "timestamp": "2026-12-04T11:46:05.884Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 852,
+    "timestamp": "2026-12-04T11:47:54.136Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 853,
+    "timestamp": "2026-12-04T11:51:37.694Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 854,
+    "timestamp": "2026-12-04T11:51:40.811Z",
+    "channel": "SYSTEM",
+    "message": "User signed out. Terminal locked."
+  },
+  {
+    "id": 855,
+    "timestamp": "2026-12-04T11:51:41.626Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 856,
+    "timestamp": "2026-12-04T11:54:19.525Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 857,
+    "timestamp": "2026-12-04T11:57:25.680Z",
+    "channel": "SYSTEM",
+    "message": "User signed out. Terminal locked."
+  },
+  {
+    "id": 858,
+    "timestamp": "2026-12-04T11:57:41.011Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: parkadmin@gmail.com (Role: ADMIN)"
+  },
+  {
+    "id": 859,
+    "timestamp": "2026-12-04T11:58:54.797Z",
+    "channel": "SYSTEM",
+    "message": "User signed out. Terminal locked."
+  },
+  {
+    "id": 860,
+    "timestamp": "2026-12-04T11:58:58.819Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 861,
+    "timestamp": "2026-12-04T11:58:58.867Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 862,
+    "timestamp": "2026-12-04T11:58:58.869Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 863,
+    "timestamp": "2026-12-04T11:58:58.870Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 864,
+    "timestamp": "2026-12-04T11:58:58.871Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 865,
+    "timestamp": "2026-12-04T11:58:58.872Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 866,
+    "timestamp": "2026-12-04T11:58:58.873Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 867,
+    "timestamp": "2026-12-04T11:59:00.638Z",
+    "channel": "SYSTEM",
+    "message": "User signed out. Terminal locked."
+  },
+  {
+    "id": 868,
+    "timestamp": "2026-12-04T11:59:02.370Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 869,
+    "timestamp": "2026-12-04T12:01:35.041Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 870,
+    "timestamp": "2026-12-04T12:02:37.025Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 871,
+    "timestamp": "2026-12-04T12:03:04.891Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 872,
+    "timestamp": "2026-12-04T12:03:11.208Z",
+    "channel": "SYSTEM",
+    "message": "User signed out. Terminal locked."
+  },
+  {
+    "id": 873,
+    "timestamp": "2026-12-04T12:03:18.316Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 874,
+    "timestamp": "2026-12-04T12:03:59.039Z",
+    "channel": "SYSTEM",
+    "message": "User signed out. Terminal locked."
+  },
+  {
+    "id": 875,
+    "timestamp": "2026-12-04T12:03:59.281Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 876,
+    "timestamp": "2026-12-04T12:01:37.627Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 877,
+    "timestamp": "2026-12-04T12:01:37.630Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 878,
+    "timestamp": "2026-12-04T12:04:33.582Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 879,
+    "timestamp": "2026-12-04T12:04:41.472Z",
+    "channel": "SYSTEM",
+    "message": "User signed out. Terminal locked."
+  },
+  {
+    "id": 880,
+    "timestamp": "2026-12-04T12:04:43.126Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 881,
+    "timestamp": "2026-12-04T12:06:41.992Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 882,
+    "timestamp": "2026-12-04T12:07:07.278Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 883,
+    "timestamp": "2026-12-04T12:22:09.835Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 884,
+    "timestamp": "2026-12-04T12:22:48.317Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 885,
+    "timestamp": "2026-12-04T12:23:25.784Z",
+    "channel": "PAYMENT",
+    "message": "BKASH demo payment completed for AP-12345: $2.00."
+  },
+  {
+    "id": 886,
+    "timestamp": "2026-12-04T12:23:47.715Z",
+    "channel": "PAYMENT",
+    "message": "Cash demo payment completed for AP-23456: $3.00."
+  },
+  {
+    "id": 887,
+    "timestamp": "2026-12-04T12:27:46.149Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 888,
+    "timestamp": "2026-12-04T12:29:22.671Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 889,
+    "timestamp": "2026-12-04T12:30:20.769Z",
+    "channel": "SYSTEM",
+    "message": "User signed out. Terminal locked."
+  },
+  {
+    "id": 890,
+    "timestamp": "2026-12-04T12:30:27.162Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 891,
+    "timestamp": "2026-12-04T12:30:29.209Z",
+    "channel": "USER_PORTAL",
+    "message": "Loaded credential: AP-85638 [Plate: NY-2690, Class: EV Sedan]"
+  },
+  {
+    "id": 892,
+    "timestamp": "2026-12-04T12:30:38.233Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 893,
+    "timestamp": "2026-12-04T12:30:47.426Z",
+    "channel": "OPTICAL_CAM",
+    "message": "Webcam online; continuous autofocus unavailable."
+  },
+  {
+    "id": 894,
+    "timestamp": "2026-12-04T12:30:52.543Z",
+    "channel": "GATE_ENTRY",
+    "message": "Validated AP-85638. Five-minute bay scan grace started. Barrier Arm Raised."
+  },
+  {
+    "id": 895,
+    "timestamp": "2026-12-04T12:30:56.555Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 896,
+    "timestamp": "2026-12-04T12:31:02.113Z",
+    "channel": "DRIVER",
+    "message": "Opened bay scanner for Bay A-02. Status: AVAILABLE (Standard)."
+  },
+  {
+    "id": 897,
+    "timestamp": "2026-12-04T12:31:04.345Z",
+    "channel": "DRIVER",
+    "message": "Ticket AP-85638 confirmed parking at Bay A-02."
+  },
+  {
+    "id": 898,
+    "timestamp": "2026-12-04T12:31:19.342Z",
+    "channel": "GATE_EXIT",
+    "message": "Discharged AP-85638 [NY-2690]. Paid: $1.00. Bay A-02 cleared."
+  },
+  {
+    "id": 899,
+    "timestamp": "2026-12-04T12:31:23.350Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 900,
+    "timestamp": "2026-12-04T12:31:39.520Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 901,
+    "timestamp": "2026-12-04T12:31:46.810Z",
+    "channel": "OPTICAL_CAM",
+    "message": "Webcam online; continuous autofocus unavailable."
+  },
+  {
+    "id": 902,
+    "timestamp": "2026-12-04T12:31:52.379Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 903,
+    "timestamp": "2026-12-04T12:31:55.113Z",
+    "channel": "USER_PORTAL",
+    "message": "Loaded credential: AP-99181 [Plate: TX-3118, Class: SUV]"
+  },
+  {
+    "id": 904,
+    "timestamp": "2026-12-04T12:32:01.238Z",
+    "channel": "GATE_ENTRY",
+    "message": "Validated AP-99181. Five-minute bay scan grace started. Barrier Arm Raised."
+  },
+  {
+    "id": 905,
+    "timestamp": "2026-12-04T12:32:05.244Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 906,
+    "timestamp": "2026-12-04T12:32:08.903Z",
+    "channel": "DRIVER",
+    "message": "Opened bay scanner for Bay L1-A-15. Status: AVAILABLE (Standard)."
+  },
+  {
+    "id": 907,
+    "timestamp": "2026-12-04T12:32:10.464Z",
+    "channel": "DRIVER",
+    "message": "Ticket AP-99181 confirmed parking at Bay L1-A-15."
+  },
+  {
+    "id": 908,
+    "timestamp": "2026-12-04T12:32:26.999Z",
+    "channel": "GATE_EXIT",
+    "message": "Final scan recorded for AP-99181 [TX-3118]. Payment due: $1.00."
+  },
+  {
+    "id": 909,
+    "timestamp": "2026-12-04T12:32:40.067Z",
+    "channel": "GATE_EXIT",
+    "message": "Payment confirmed for AP-99181. Opening exit barrier."
+  },
+  {
+    "id": 910,
+    "timestamp": "2026-12-04T12:32:41.511Z",
+    "channel": "PAYMENT",
+    "message": "ROCKET demo payment completed for AP-99181: $1.00."
+  },
+  {
+    "id": 911,
+    "timestamp": "2026-12-04T12:32:44.071Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 912,
+    "timestamp": "2026-12-04T12:35:25.773Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 913,
+    "timestamp": "2026-12-04T12:35:25.778Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 914,
+    "timestamp": "2026-12-04T12:36:55.770Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 915,
+    "timestamp": "2026-12-04T12:36:56.951Z",
+    "channel": "SYSTEM",
+    "message": "User signed out. Terminal locked."
+  },
+  {
+    "id": 916,
+    "timestamp": "2026-12-04T12:36:57.625Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 917,
+    "timestamp": "2026-12-04T12:37:16.958Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 918,
+    "timestamp": "2026-12-04T12:37:36.399Z",
+    "channel": "USER_PORTAL",
+    "message": "Loaded credential: AP-89789 [Plate: NY-2690, Class: SUV]"
+  },
+  {
+    "id": 919,
+    "timestamp": "2026-12-04T12:37:42.155Z",
+    "channel": "OPTICAL_CAM",
+    "message": "Webcam online; continuous autofocus unavailable."
+  },
+  {
+    "id": 920,
+    "timestamp": "2026-12-04T12:37:50.381Z",
+    "channel": "GATE_ENTRY",
+    "message": "Validated AP-89789. Five-minute bay scan grace started. Barrier Arm Raised."
+  },
+  {
+    "id": 921,
+    "timestamp": "2026-12-04T12:37:54.397Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 922,
+    "timestamp": "2026-12-04T12:37:58.448Z",
+    "channel": "DRIVER",
+    "message": "Opened bay scanner for Bay A-01. Status: AVAILABLE (Standard)."
+  },
+  {
+    "id": 923,
+    "timestamp": "2026-12-04T12:38:00.217Z",
+    "channel": "DRIVER",
+    "message": "Ticket AP-89789 confirmed parking at Bay A-01."
+  },
+  {
+    "id": 924,
+    "timestamp": "2026-12-04T12:38:07.983Z",
+    "channel": "GATE_EXIT",
+    "message": "Final scan recorded for AP-89789 [NY-2690]. Payment due: $1.00."
+  },
+  {
+    "id": 925,
+    "timestamp": "2026-12-04T12:38:20.828Z",
+    "channel": "PAYMENT",
+    "message": "MASTERCARD demo payment completed for AP-89789: $1.00."
+  },
+  {
+    "id": 926,
+    "timestamp": "2026-12-04T12:38:21.182Z",
+    "channel": "GATE_EXIT",
+    "message": "Payment confirmed for AP-89789. Opening exit barrier."
+  },
+  {
+    "id": 927,
+    "timestamp": "2026-12-04T12:38:25.189Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 928,
+    "timestamp": "2026-12-04T12:39:39.750Z",
+    "channel": "OPTICAL_CAM",
+    "message": "Webcam optical stream suspended."
+  },
+  {
+    "id": 929,
+    "timestamp": "2026-12-04T12:40:43.508Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 930,
+    "timestamp": "2026-12-04T12:40:58.203Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 931,
+    "timestamp": "2026-12-04T12:40:57.719Z",
+    "channel": "SYSTEM",
+    "message": "User signed out. Terminal locked."
+  },
+  {
+    "id": 932,
+    "timestamp": "2026-12-04T12:40:58.630Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 933,
+    "timestamp": "2026-12-04T12:41:02.243Z",
+    "channel": "USER_PORTAL",
+    "message": "Loaded credential: AP-37769 [Plate: NY-2690, Class: EV Sedan]"
+  },
+  {
+    "id": 934,
+    "timestamp": "2026-12-04T12:41:10.061Z",
+    "channel": "OPTICAL_CAM",
+    "message": "Webcam online; continuous autofocus unavailable."
+  },
+  {
+    "id": 935,
+    "timestamp": "2026-12-04T12:41:13.006Z",
+    "channel": "GATE_ENTRY",
+    "message": "Validated AP-37769. Five-minute bay scan grace started. Barrier Arm Raised."
+  },
+  {
+    "id": 936,
+    "timestamp": "2026-12-04T12:41:17.011Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 937,
+    "timestamp": "2026-12-04T12:41:19.547Z",
+    "channel": "DRIVER",
+    "message": "Opened bay scanner for Bay A-06. Status: AVAILABLE (EV Charge)."
+  },
+  {
+    "id": 938,
+    "timestamp": "2026-12-04T12:41:20.976Z",
+    "channel": "DRIVER",
+    "message": "Ticket AP-37769 confirmed parking at Bay A-06."
+  },
+  {
+    "id": 939,
+    "timestamp": "2026-12-04T12:41:29.095Z",
+    "channel": "GATE_EXIT",
+    "message": "Final scan recorded for AP-37769 [NY-2690]. Payment due: $1.00."
+  },
+  {
+    "id": 940,
+    "timestamp": "2026-12-04T12:41:38.903Z",
+    "channel": "PAYMENT",
+    "message": "ROCKET demo payment completed for AP-37769: $1.00."
+  },
+  {
+    "id": 941,
+    "timestamp": "2026-12-04T12:41:40.258Z",
+    "channel": "GATE_EXIT",
+    "message": "Payment confirmed for AP-37769. Opening exit barrier."
+  },
+  {
+    "id": 942,
+    "timestamp": "2026-12-04T12:41:44.263Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 943,
+    "timestamp": "2026-12-04T12:46:50.145Z",
+    "channel": "OPTICAL_CAM",
+    "message": "Webcam optical stream suspended."
+  },
+  {
+    "id": 944,
+    "timestamp": "2026-12-04T12:52:44.898Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 945,
+    "timestamp": "2026-12-04T12:52:54.520Z",
+    "channel": "SYSTEM",
+    "message": "User signed out. Terminal locked."
+  },
+  {
+    "id": 946,
+    "timestamp": "2026-12-04T12:53:07.734Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 947,
+    "timestamp": "2026-12-04T12:53:11.314Z",
+    "channel": "USER_PORTAL",
+    "message": "Loaded credential: AP-45909 [Plate: NY-2690, Class: SUV]"
+  },
+  {
+    "id": 948,
+    "timestamp": "2026-12-04T12:53:19.646Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 949,
+    "timestamp": "2026-12-04T12:53:26.258Z",
+    "channel": "OPTICAL_CAM",
+    "message": "Webcam online; continuous autofocus unavailable."
+  },
+  {
+    "id": 950,
+    "timestamp": "2026-12-04T12:53:30.411Z",
+    "channel": "GATE_ENTRY",
+    "message": "Validated AP-45909. Five-minute bay scan grace started. Barrier Arm Raised."
+  },
+  {
+    "id": 951,
+    "timestamp": "2026-12-04T12:53:34.416Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 952,
+    "timestamp": "2026-12-04T12:53:47.973Z",
+    "channel": "DRIVER",
+    "message": "Opened bay scanner for Bay A-06. Status: AVAILABLE (EV Charge)."
+  },
+  {
+    "id": 953,
+    "timestamp": "2026-12-04T12:53:59.815Z",
+    "channel": "DRIVER",
+    "message": "Opened bay scanner for Bay A-06. Status: AVAILABLE (EV Charge)."
+  },
+  {
+    "id": 954,
+    "timestamp": "2026-12-04T12:54:04.388Z",
+    "channel": "DRIVER",
+    "message": "Opened bay scanner for Bay A-04. Status: AVAILABLE (Standard)."
+  },
+  {
+    "id": 955,
+    "timestamp": "2026-12-04T12:54:15.171Z",
+    "channel": "DRIVER",
+    "message": "Opened bay scanner for Bay A-01. Status: AVAILABLE (Standard)."
+  },
+  {
+    "id": 956,
+    "timestamp": "2026-12-04T12:54:24.192Z",
+    "channel": "GATE_EXIT",
+    "message": "Final scan recorded for AP-45909 [NY-2690]. Payment due: $0.00."
+  },
+  {
+    "id": 957,
+    "timestamp": "2026-12-04T12:54:33.103Z",
+    "channel": "PAYMENT",
+    "message": "AMEX demo payment completed for AP-45909: $0.00."
+  },
+  {
+    "id": 958,
+    "timestamp": "2026-12-04T12:54:32.657Z",
+    "channel": "GATE_EXIT",
+    "message": "Payment confirmed for AP-45909. Opening exit barrier."
+  },
+  {
+    "id": 959,
+    "timestamp": "2026-12-04T12:54:36.663Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 960,
+    "timestamp": "2026-12-04T12:54:45.276Z",
+    "channel": "USER_PORTAL",
+    "message": "Loaded credential: AP-31939 [Plate: NY-2690, Class: SUV]"
+  },
+  {
+    "id": 961,
+    "timestamp": "2026-12-04T12:54:59.227Z",
+    "channel": "GATE_ENTRY",
+    "message": "Validated AP-31939. Five-minute bay scan grace started. Barrier Arm Raised."
+  },
+  {
+    "id": 962,
+    "timestamp": "2026-12-04T12:55:03.229Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 963,
+    "timestamp": "2026-12-04T12:55:08.022Z",
+    "channel": "DRIVER",
+    "message": "Opened bay scanner for Bay A-01. Status: AVAILABLE (Standard)."
+  },
+  {
+    "id": 964,
+    "timestamp": "2026-12-04T12:57:37.275Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 965,
+    "timestamp": "2026-12-04T12:57:41.495Z",
+    "channel": "DRIVER",
+    "message": "Opened bay scanner for Bay A-01. Status: AVAILABLE (Standard)."
+  },
+  {
+    "id": 966,
+    "timestamp": "2026-12-04T12:57:43.184Z",
+    "channel": "DRIVER",
+    "message": "Ticket AP-31939 reserved Bay A-01 for five minutes."
+  },
+  {
+    "id": 967,
+    "timestamp": "2026-12-04T12:58:20.306Z",
+    "channel": "DRIVER",
+    "message": "Opened bay scanner for assigned Bay A-01. Status: BOOKED."
+  },
+  {
+    "id": 968,
+    "timestamp": "2026-12-04T12:58:22.383Z",
+    "channel": "DRIVER",
+    "message": "Ticket AP-31939 confirmed parking at Bay A-01."
+  },
+  {
+    "id": 969,
+    "timestamp": "2026-12-04T12:58:31.040Z",
+    "channel": "DRIVER",
+    "message": "Opened bay scanner for assigned Bay A-01. Status: PARKED."
+  },
+  {
+    "id": 970,
+    "timestamp": "2026-12-04T12:58:33.182Z",
+    "channel": "DRIVER",
+    "message": "Opened bay scanner for assigned Bay A-01. Status: PARKED."
+  },
+  {
+    "id": 971,
+    "timestamp": "2026-12-04T12:58:36.477Z",
+    "channel": "DRIVER",
+    "message": "Opened bay scanner for assigned Bay A-01. Status: PARKED."
+  },
+  {
+    "id": 972,
+    "timestamp": "2026-12-04T13:01:32.603Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 973,
+    "timestamp": "2026-12-04T13:01:32.612Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 974,
+    "timestamp": "2026-12-04T13:02:37.039Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 975,
+    "timestamp": "2026-12-04T13:02:37.047Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
+  },
+  {
+    "id": 976,
+    "timestamp": "2026-12-04T13:04:03.874Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: admin@parking-system.test (Role: ADMIN)"
+  },
+  {
+    "id": 977,
+    "timestamp": "2026-12-04T13:04:07.592Z",
+    "channel": "GATE_EXIT",
+    "message": "Final scan recorded for AP-31939 [NY-2690]. Payment due: $1.00."
+  },
+  {
+    "id": 978,
+    "timestamp": "2026-12-04T13:04:12.527Z",
+    "channel": "SYSTEM",
+    "message": "Session authenticated: driver@parking-system.test (Role: USER)"
+  },
+  {
+    "id": 979,
+    "timestamp": "2026-12-04T13:04:18.163Z",
+    "channel": "PAYMENT",
+    "message": "AMEX demo payment completed for AP-31939: $1.00."
+  },
+  {
+    "id": 980,
+    "timestamp": "2026-12-04T13:04:17.902Z",
+    "channel": "GATE_EXIT",
+    "message": "Payment confirmed for AP-31939. Opening exit barrier."
+  },
+  {
+    "id": 981,
+    "timestamp": "2026-12-04T13:04:21.906Z",
+    "channel": "SERVO",
+    "message": "Barrier arm lowered to 0°. Ground loop clear."
+  },
+  {
+    "id": 982,
+    "timestamp": "2026-12-04T13:49:51.122Z",
+    "channel": "WARN",
+    "message": "Ticket list sync failed: Failed to fetch"
   }
 ]
